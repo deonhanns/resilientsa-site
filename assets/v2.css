@@ -1,0 +1,54 @@
+/* v2: funder-ready one-page brief */
+.v2-h2 { font-size: 28px; line-height: 1.15; margin-top: var(--space-4); max-width: 720px; }
+.v2-lede { max-width: 680px; margin-top: var(--space-3); font: 400 16px/1.65 var(--font-body); color: var(--bark-600); }
+.v2-more { margin-top: var(--space-6); font: 600 15px var(--font-body); }
+.v2-more a { text-decoration: none; }
+
+.story { display: grid; grid-template-columns: 1fr; gap: var(--space-5); margin-top: var(--space-8); }
+.story-panel { margin: 0; background: var(--canvas-raised); border: 1px solid rgba(44,42,41,0.1); border-radius: var(--radius-xl); padding: var(--space-5); display: flex; flex-direction: column; gap: var(--space-4); }
+.story-panel img { width: 100%; height: auto; border-radius: var(--radius-md); }
+.story-panel figcaption { font: 400 15px/1.6 var(--font-body); color: var(--bark-600); }
+.story-num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: var(--clay); color: var(--bark-900); font: 700 14px var(--font-display); margin-right: 10px; }
+@media (min-width: 860px) { .story { grid-template-columns: repeat(3, 1fr); } }
+
+.fund-head { display: flex; flex-direction: column; gap: var(--space-6); align-items: flex-start; }
+.fund-art { width: 100%; max-width: 320px; height: auto; }
+@media (min-width: 860px) { .fund-head { flex-direction: row; align-items: center; justify-content: space-between; } .fund-head-text { flex: 1; } }
+
+.pieces { display: grid; grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-6); }
+.piece { background: var(--canvas-raised); border: 1px solid rgba(44,42,41,0.1); border-radius: var(--radius-xl); padding: var(--space-6); display: flex; flex-direction: column; gap: 10px; }
+.piece p { font: 400 15px/1.6 var(--font-body); color: var(--bark-600); }
+.piece-proof { border-top: 1px solid rgba(44,42,41,0.1); padding-top: 10px; }
+.piece-budget { margin-top: auto; align-self: flex-start; padding: 4px 10px; border-radius: var(--radius-pill); background: var(--aloe-tint); color: var(--aloe-deep); font: 600 12px var(--font-body); }
+@media (min-width: 860px) { .pieces { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .pieces { grid-template-columns: repeat(4, 1fr); } }
+
+.people { display: grid; grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-6); }
+.person { background: var(--canvas); border: 1px solid rgba(44,42,41,0.1); border-radius: var(--radius-xl); padding: var(--space-5); display: flex; flex-direction: column; gap: 8px; }
+.person p { font: 400 15px/1.55 var(--font-body); color: var(--bark-600); }
+@media (min-width: 860px) { .people { grid-template-columns: repeat(4, 1fr); } }
+
+.contact-box { max-width: 720px; }
+.contact-email { margin: var(--space-5) 0; font: 700 24px var(--font-display); }
+.contact-email a { text-decoration: none; }
+.print-btn { font-family: var(--font-display); }
+
+/* Print: the page becomes the pilot brief */
+@media print {
+  @page { margin: 14mm; }
+  body { background: #fff; font-size: 11pt; }
+  .nav, .hero-ctas, .print-btn, footer.site .footer-links a[href="privacy.html"] { display: none !important; }
+  section.block, .hero { padding: 10px 0 !important; break-inside: avoid; }
+  section.block.dark { background: #fff !important; color: var(--bark-900) !important; border-top: 2px solid var(--bark-900); }
+  section.block.dark h2, section.block.dark p, section.block.dark .split .col-body p { color: var(--bark-900) !important; }
+  section.block.raised { background: #fff !important; }
+  .hero h1 { font-size: 30px !important; }
+  .hero-art { max-width: 200px; }
+  .story-panel img, .fund-art { max-height: 150px; width: auto; }
+  .story { grid-template-columns: repeat(3, 1fr) !important; gap: 10px; }
+  .pieces { grid-template-columns: repeat(2, 1fr) !important; gap: 8px; }
+  .people { grid-template-columns: repeat(4, 1fr) !important; gap: 8px; }
+  .status-grid { flex-direction: row !important; }
+  .piece, .story-panel, .person, .status-col { padding: 10px !important; break-inside: avoid; }
+  a { color: var(--bark-900); text-decoration: none; }
+}
