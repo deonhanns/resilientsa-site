@@ -52,3 +52,12 @@
   .piece, .story-panel, .person, .status-col { padding: 10px !important; break-inside: avoid; }
   a { color: var(--bark-900); text-decoration: none; }
 }
+
+/* Mobile fit: headings scale with the screen and never run off it */
+html, body { overflow-x: clip; }
+.hero-inner > div { min-width: 0; max-width: 100%; }
+.hero h1 { font-size: clamp(28px, 8vw, 60px); line-height: 1.05; overflow-wrap: break-word; hyphens: manual; }
+.v2-h2, .split h2 { overflow-wrap: break-word; }
+.hero-badge { max-width: 100%; flex-wrap: wrap; }
+.contact-email { font-size: clamp(18px, 6vw, 24px); overflow-wrap: anywhere; }
+.story > *, .pieces > *, .people > * { min-width: 0; }
