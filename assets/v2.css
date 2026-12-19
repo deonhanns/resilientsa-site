@@ -61,3 +61,4 @@ html, body { overflow-x: clip; }
 .hero-badge { max-width: 100%; flex-wrap: wrap; }
 .contact-email { font-size: clamp(18px, 6vw, 24px); overflow-wrap: anywhere; }
 .story > *, .pieces > *, .people > * { min-width: 0; }
+@media (min-width: 900px) { .hero h1 { font-size: clamp(36px, 4.6vw, 60px); } }
