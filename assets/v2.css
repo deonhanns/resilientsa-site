@@ -69,3 +69,4 @@ html, body { overflow-x: clip; }
 
 .hero-sub { font: 600 20px/1.4 var(--font-display); color: var(--bark-900); max-width: 520px; margin-bottom: var(--space-4); }
 @media (min-width: 900px) { .hero-sub { font-size: 23px; } }
+.hero-inner > .hero-art { max-width: 420px; }
