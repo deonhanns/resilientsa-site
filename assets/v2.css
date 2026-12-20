@@ -122,3 +122,5 @@ a.piece-budget:hover { text-decoration: underline; }
   .contact-head { flex-direction: column-reverse; align-items: stretch; gap: var(--space-4, 16px); }
   .contact-head .contact-art { flex: none; max-width: 260px; margin: 0 auto; }
 }
+/* trim the empty bands above and below the post box drawing */
+.contact-head .contact-art img { aspect-ratio: 840 / 540; object-fit: cover; object-position: center; height: auto; }
