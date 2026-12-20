@@ -185,13 +185,35 @@
     <div class="contact-art"><img src="assets/contact-hero.webp" width="840" height="840" alt="An illustration of a green post box with a letter in its slot, beside four people at a wooden table reading a letter and writing a reply together." style="width:100%;height:auto;"></div>
     <div class="contact-box">
       <h2 class="v2-h2">Talk to us</h2>
-      <p class="v2-lede">Tell us what you fund and what you'd want to see, and we'll tell you whether this fits.</p>
-      <p class="contact-email"><span class="email-text">hello@resilientsa.org</span></p>
-      <div class="hero-ctas">
-        <button type="button" class="btn btn-primary copy-email" data-email="hello@resilientsa.org">Copy email address</button>
-        <button type="button" class="btn btn-ghost print-btn" onclick="window.print()">Save this page as a PDF</button>
-      </div>
-      <p class="contact-help">Write to us at this address and ask for the pilot brief and budget, line by line. If your computer has a mail app, you can also <a href="mailto:hello@resilientsa.org?subject=Pilot%20brief%20request">open a new email</a>.</p>
+      <p class="v2-lede">Tell us what you fund and what you'd want to see, and we'll tell you whether this fits. Ask us for the pilot brief and budget, line by line.</p>
+      <form class="contact-form" id="contact-form" method="post" action="https://portal.resilientsa.org/api/public/enquiry" data-endpoint="https://portal.resilientsa.org/api/public/enquiry" novalidate>
+        <div class="cf-row">
+          <label>Your name<input name="name" required maxlength="120" autocomplete="name"></label>
+          <label>Your email<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+        </div>
+        <label>Organisation <span class="cf-opt">(if any)</span><input name="organisation" maxlength="160" autocomplete="organization"></label>
+        <label>What it's about
+          <select name="topic" required>
+            <option value="funder">Funding the pilot</option>
+            <option value="grounder_partner">Working with us as a grounder or partner</option>
+            <option value="community">Our community wants to take part</option>
+            <option value="press">Press or media</option>
+            <option value="other">Something else</option>
+          </select>
+        </label>
+        <label>Your message<textarea name="message" required minlength="10" maxlength="5000" rows="6"></textarea></label>
+        <label class="cf-hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <input type="hidden" name="t" value="0">
+        <input type="hidden" name="source_page" value="index.html#contact">
+        <label class="cf-consent"><input type="checkbox" name="consent" value="true" required> <span>I agree that ResilientSA may keep my details and message to reply to me. Our four directors can see it. See our <a href="privacy.html">privacy notice</a>.</span></label>
+        <input type="hidden" name="consent_text" value="I agree that ResilientSA may keep my details and message to reply to me. Our four directors can see it. See our privacy notice.">
+        <div class="hero-ctas">
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <button type="button" class="btn btn-ghost print-btn" onclick="window.print()">Save this page as a PDF</button>
+        </div>
+        <p class="cf-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="contact-help">Rather use email? Write to <span class="email-copy"><strong class="email-text">hello@resilientsa.org</strong> <button type="button" class="copy-email copy-small" data-email="hello@resilientsa.org">Copy</button></span></p>
     </div>
   </div>
 </section>
@@ -208,5 +230,6 @@
 </footer>
 
 <script src="assets/contact.js?v=1" defer></script>
+<script src="assets/contact-form.js?v=1" defer></script>
 </body>
 </html>

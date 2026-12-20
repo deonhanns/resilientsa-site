@@ -85,3 +85,19 @@ a.piece-budget:hover { text-decoration: underline; }
 .contact-layout .contact-box { flex: 1 1 0; }
 @media (max-width: 760px) { .contact-layout { flex-direction: column; align-items: stretch; gap: var(--space-5, 24px); } .contact-art { max-width: 340px; margin: 0 auto; order: 2; } }
 @media print { .contact-art { display: none !important; } }
+/* contact form (branch contact-form, not live until the Boardroom intake exists) */
+.contact-layout { align-items: flex-start; }
+.contact-form { display: grid; gap: 14px; margin-top: var(--space-5); }
+.contact-form label { display: grid; gap: 6px; font: 600 14px var(--font-body); }
+.contact-form input, .contact-form select, .contact-form textarea { font: 400 16px var(--font-body); padding: 10px 12px; border: 1px solid rgba(44,42,41,0.25); border-radius: var(--radius-md, 10px); background: var(--canvas, #fff); color: inherit; width: 100%; box-sizing: border-box; }
+.contact-form textarea { resize: vertical; }
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.cf-opt { font-weight: 400; opacity: .7; }
+.cf-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-form .cf-consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+.cf-consent input { width: auto; margin-top: 4px; }
+.cf-status { min-height: 1.4em; margin: 0; }
+.cf-status.ok { color: var(--aloe-deep, #2f5a3f); font-weight: 600; }
+.cf-status.err { color: #9a3a1f; font-weight: 600; }
+@media (max-width: 760px) { .cf-row { grid-template-columns: 1fr; } }
+@media print { .contact-form { display: none !important; } }
