@@ -124,3 +124,13 @@ a.piece-budget:hover { text-decoration: underline; }
 }
 /* trim the empty bands above and below the post box drawing */
 .contact-head .contact-art img { aspect-ratio: 840 / 540; object-fit: cover; object-position: center; height: auto; }
+/* contact section, balanced two columns (Bones, 20 Dec, replaces contact-head layout) */
+#contact .contact-grid { display: grid; grid-template-columns: minmax(0, 640px) minmax(0, 460px); justify-content: center; align-items: center; column-gap: 72px; }
+#contact .contact-main { min-width: 0; }
+#contact .contact-main .contact-form { max-width: none; }
+#contact .contact-grid > .contact-art { max-width: none; width: 100%; margin: 0; flex: none; align-self: center; }
+#contact .contact-grid > .contact-art img { aspect-ratio: 840 / 540; object-fit: cover; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  #contact .contact-grid { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-5, 24px); }
+  #contact .contact-grid > .contact-art { order: -1; max-width: 300px; margin: 0 auto; }
+}
