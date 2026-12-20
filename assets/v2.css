@@ -70,3 +70,12 @@ html, body { overflow-x: clip; }
 .hero-sub { font: 600 20px/1.4 var(--font-display); color: var(--bark-900); max-width: 520px; margin-bottom: var(--space-4); }
 @media (min-width: 900px) { .hero-sub { font-size: 23px; } }
 .hero-inner > .hero-art { max-width: 420px; }
+/* contact: visible address + copy (20 Dec) */
+section[id], [id="contact"] { scroll-margin-top: 84px; }
+.email-text { user-select: all; -webkit-user-select: all; }
+.contact-help { color: var(--bark-600, #5a5550); max-width: 560px; margin-top: var(--space-4); }
+.copy-small { font: 600 12px var(--font-body); padding: 3px 10px; margin-left: 6px; border-radius: var(--radius-pill); border: 1px solid rgba(44,42,41,0.25); background: transparent; color: inherit; cursor: pointer; vertical-align: middle; }
+.copy-small:hover { background: var(--aloe-tint); }
+a.piece-budget { text-decoration: none; cursor: pointer; }
+a.piece-budget:hover { text-decoration: underline; }
+@media print { .copy-email, .copy-small, .contact-help a { display: none !important; } }

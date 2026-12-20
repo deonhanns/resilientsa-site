@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500;700&family=Inter:wght@400;500;600&family=Bungee&display=swap">
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="stylesheet" href="assets/v2.css?v=3">
+<link rel="stylesheet" href="assets/v2.css?v=4">
 </head>
 <body>
 <nav class="nav">
@@ -38,7 +38,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-art"><img src="assets/home-hero.png" alt="An illustration of a person weaving the word Ubuntu into a large loom, with icons for water, food, health, safety, energy and skills and trade woven into the fabric." style="width:100%;height:auto;"></div>
+    <div class="hero-art"><img src="assets/home-hero.png" width="840" height="840" alt="An illustration of a person weaving the word Ubuntu into a large loom, with icons for water, food, health, safety, energy and skills and trade woven into the fabric." style="width:100%;height:auto;"></div>
     <div>
       <span class="hero-badge" style="background:var(--aloe-tint);"><span class="dot" style="background:var(--aloe);"></span>Registered non-profit company 2026/875818/08</span>
       <h1>Weave Ubuntu before the crisis.</h1>
@@ -66,15 +66,15 @@
     <p class="v2-lede">We'll start in two places: Delft on the Cape Flats, and Piketberg, a farming town on the West Coast. One of our directors has worked in Delft for 25 years, and another runs Germinate in Piketberg. Local people we train will run the pilot, using the app we've already built.</p>
     <div class="story">
       <figure class="story-panel">
-        <img src="assets/communities-hero.png" alt="An illustration of a facilitator showing a network diagram on a tablet to a residents' association member and a community police forum representative around a table with a map.">
+        <img src="assets/communities-hero.png" width="840" height="840" alt="An illustration of a facilitator showing a network diagram on a tablet to a residents' association member and a community police forum representative around a table with a map.">
         <figcaption><span class="story-num">1</span>It starts with the people a community already trusts, like the residents' association or the community police forum.</figcaption>
       </figure>
       <figure class="story-panel">
-        <img src="assets/platform-hero.png" alt="An illustration of a steward showing a phone with the platform's icons to three community members.">
+        <img src="assets/platform-hero.png" width="840" height="840" alt="An illustration of a steward showing a phone with the platform's icons to three community members.">
         <figcaption><span class="story-num">2</span>Neighbours use a simple app to say what they can offer and what they need. A steward from the area sees who might be slipping through the cracks.</figcaption>
       </figure>
       <figure class="story-panel">
-        <img src="assets/grounders-hero.png" alt="An illustration of a community workshop, with a young mechanic showing an older resident how an e-bike works.">
+        <img src="assets/grounders-hero.png" width="840" height="840" alt="An illustration of a community workshop, with a young mechanic showing an older resident how an e-bike works.">
         <figcaption><span class="story-num">3</span>We train local people to run it, so the skills and the network stay in the community after the pilot.</figcaption>
       </figure>
     </div>
@@ -116,32 +116,32 @@
         <h2 class="v2-h2">What your money does</h2>
         <p class="v2-lede">You can fund the whole pilot or one piece of it. Each piece says what you'll be able to see once it's done. Ask us and we'll send the budget, line by line.</p>
       </div>
-      <img class="fund-art" src="assets/funders-hero.png" alt="An illustration of a funder holding a bag marked Initial Grant outside a community workshop that runs itself.">
+      <img class="fund-art" src="assets/funders-hero.png" width="840" height="840" alt="An illustration of a funder holding a bag marked Initial Grant outside a community workshop that runs itself.">
     </div>
     <div class="pieces">
       <div class="piece">
         <div class="card-title">Training local people</div>
         <p>People from each community learn to run the gatherings and look out for their neighbours.</p>
         <p class="piece-proof"><strong>You'll see:</strong> who trained, and what they went on to run.</p>
-        <span class="piece-budget">Budget on request</span>
+        <a class="piece-budget" href="#contact">Ask us for this budget &rarr;</a>
       </div>
       <div class="piece">
         <div class="card-title">Gatherings in each place</div>
         <p>Regular community sessions in Delft and Piketberg through the pilot.</p>
         <p class="piece-proof"><strong>You'll see:</strong> dates, how many came, and what came out of each one.</p>
-        <span class="piece-budget">Budget on request</span>
+        <a class="piece-budget" href="#contact">Ask us for this budget &rarr;</a>
       </div>
       <div class="piece">
         <div class="card-title">Getting the app ready</div>
         <p>Real SMS sign-in, the features still to build, and an independent security and privacy check before anyone's data goes in.</p>
         <p class="piece-proof"><strong>You'll see:</strong> the review's findings and what we fixed.</p>
-        <span class="piece-budget">Budget on request</span>
+        <a class="piece-budget" href="#contact">Ask us for this budget &rarr;</a>
       </div>
       <div class="piece">
         <div class="card-title">Measuring what changes</div>
         <p>We check in with people at the start and at the end of the pilot.</p>
         <p class="piece-proof"><strong>You'll see:</strong> the results, good or bad, with nobody named.</p>
-        <span class="piece-budget">Budget on request</span>
+        <a class="piece-budget" href="#contact">Ask us for this budget &rarr;</a>
       </div>
     </div>
   </div>
@@ -185,11 +185,12 @@
     <div class="contact-box">
       <h2 class="v2-h2">Talk to us</h2>
       <p class="v2-lede">Tell us what you fund and what you'd want to see, and we'll tell you whether this fits.</p>
-      <p class="contact-email"><a href="mailto:hello@resilientsa.org?subject=Pilot%20brief%20request">hello@resilientsa.org</a></p>
+      <p class="contact-email"><span class="email-text">hello@resilientsa.org</span></p>
       <div class="hero-ctas">
-        <a href="mailto:hello@resilientsa.org?subject=Pilot%20brief%20request" class="btn btn-primary">Ask for the pilot brief and budget</a>
+        <button type="button" class="btn btn-primary copy-email" data-email="hello@resilientsa.org">Copy email address</button>
         <button type="button" class="btn btn-ghost print-btn" onclick="window.print()">Save this page as a PDF</button>
       </div>
+      <p class="contact-help">Write to us at this address and ask for the pilot brief and budget, line by line. If your computer has a mail app, you can also <a href="mailto:hello@resilientsa.org?subject=Pilot%20brief%20request">open a new email</a>.</p>
     </div>
   </div>
 </section>
@@ -199,11 +200,12 @@
     <div class="footer-brand">ResilientSA</div>
     <div class="footer-links">
       <a href="privacy.html">Privacy notice</a>
-      <a href="mailto:hello@resilientsa.org">hello@resilientsa.org</a>
+      <span class="email-copy"><span class="email-text">hello@resilientsa.org</span> <button type="button" class="copy-email copy-small" data-email="hello@resilientsa.org">Copy</button></span>
       <span>Gifts of community, roots of resilience. &middot; A registered non-profit company, South Africa (2026/875818/08).</span>
     </div>
   </div>
 </footer>
 
+<script src="assets/contact.js?v=1" defer></script>
 </body>
 </html>
