@@ -101,3 +101,4 @@ a.piece-budget:hover { text-decoration: underline; }
 .cf-status.err { color: #9a3a1f; font-weight: 600; }
 @media (max-width: 760px) { .cf-row { grid-template-columns: 1fr; } }
 @media print { .contact-form { display: none !important; } }
+.cf-hint { font: 400 13px var(--font-body); opacity: .75; }
