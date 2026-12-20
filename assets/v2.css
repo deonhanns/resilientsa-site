@@ -79,3 +79,9 @@ section[id], [id="contact"] { scroll-margin-top: 84px; }
 a.piece-budget { text-decoration: none; cursor: pointer; }
 a.piece-budget:hover { text-decoration: underline; }
 @media print { .copy-email, .copy-small, .contact-help a { display: none !important; } }
+/* contact section with drawing (20 Dec) */
+.contact-layout { display: flex; gap: var(--space-8, 48px); align-items: center; }
+.contact-art { flex: 0 1 400px; max-width: 420px; }
+.contact-layout .contact-box { flex: 1 1 0; }
+@media (max-width: 760px) { .contact-layout { flex-direction: column; align-items: stretch; gap: var(--space-5, 24px); } .contact-art { max-width: 340px; margin: 0 auto; order: 2; } }
+@media print { .contact-art { display: none !important; } }
