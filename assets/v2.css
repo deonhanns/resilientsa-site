@@ -102,3 +102,13 @@ a.piece-budget:hover { text-decoration: underline; }
 @media (max-width: 760px) { .cf-row { grid-template-columns: 1fr; } }
 @media print { .contact-form { display: none !important; } }
 .cf-hint { font: 400 13px var(--font-body); opacity: .75; }
+/* contact form layout, Bones pass (20 Dec) */
+.contact-form label { display: flex; flex-direction: column; gap: 6px; }
+.contact-form .cf-label { display: block; font: 600 14px var(--font-body); }
+.contact-form .cf-opt { font-weight: 400; opacity: .7; }
+.contact-form input, .contact-form select, .contact-form textarea { display: block; border-radius: 12px; min-height: 46px; }
+.contact-form select { appearance: auto; }
+.contact-form .cf-hint { display: block; margin-top: -2px; }
+.contact-form .cf-consent { flex-direction: row; gap: 10px; align-items: flex-start; font: 400 14px var(--font-body); }
+.contact-form .cf-consent input { width: 18px; height: 18px; min-height: 0; flex: 0 0 18px; margin: 2px 0 0; }
+.cf-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }

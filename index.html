@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500;700&family=Inter:wght@400;500;600&family=Bungee&display=swap">
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="stylesheet" href="assets/v2.css?v=5">
+<link rel="stylesheet" href="assets/v2.css?v=6">
 </head>
 <body>
 <nav class="nav">
@@ -188,12 +188,12 @@
       <p class="v2-lede">Tell us what you fund and what you'd want to see, and we'll tell you whether this fits. Ask us for the pilot brief and budget, line by line.</p>
       <form class="contact-form" id="contact-form" method="post" action="https://portal.resilientsa.org/api/public/enquiry" data-endpoint="https://portal.resilientsa.org/api/public/enquiry" novalidate>
         <div class="cf-row">
-          <label>Your name<input name="name" required maxlength="120" autocomplete="name"></label>
-          <label>Your email<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+          <label><span class="cf-label">Your name</span><input name="name" required maxlength="120" autocomplete="name"></label>
+          <label><span class="cf-label">Your email</span><input name="email" type="email" required maxlength="254" autocomplete="email"></label>
         </div>
-        <label>WhatsApp or mobile number <span class="cf-opt">(optional)</span><input name="phone" type="tel" maxlength="30" autocomplete="tel" inputmode="tel"><span class="cf-hint">If you'd rather we call or WhatsApp you.</span></label>
-        <label>Organisation <span class="cf-opt">(if any)</span><input name="organisation" maxlength="160" autocomplete="organization"></label>
-        <label>What is this about?
+        <label><span class="cf-label">WhatsApp or mobile number <span class="cf-opt">(optional)</span></span><input name="phone" type="tel" maxlength="30" autocomplete="tel" inputmode="tel"><span class="cf-hint">If you'd rather we call or WhatsApp you.</span></label>
+        <label><span class="cf-label">Organisation <span class="cf-opt">(if any)</span></span><input name="organisation" maxlength="160" autocomplete="organization"></label>
+        <label><span class="cf-label">What is this about?</span>
           <select name="topic" required>
             <option value="funder">I'd like to fund or support the work</option>
             <option value="grounder_partner">My organisation would like to work with you</option>
@@ -202,8 +202,8 @@
             <option value="other">Something else</option>
           </select>
         </label>
-        <label>Your message<textarea name="message" required minlength="10" maxlength="5000" rows="6"></textarea></label>
-        <label class="cf-hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label><span class="cf-label">Your message</span><textarea name="message" required minlength="10" maxlength="5000" rows="6"></textarea></label>
+        <div class="cf-hp" aria-hidden="true" style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <input type="hidden" name="t">
         <input type="hidden" name="source_page" value="index.html#contact">
         <label class="cf-consent"><input type="checkbox" name="consent" value="true" required> <span>I agree that ResilientSA may keep my details and message to reply to me. Our four directors can see it. See our <a href="privacy.html">privacy notice</a>.</span></label>
