@@ -4,313 +4,711 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>Straatklank proposal for Jits</title>
+<title>Straatklank invitation to Jits</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121615);--ink:light-dark(#1b1f1e,#eef1ef);--soft:light-dark(#5a615e,#b7bfbb);--card:light-dark(#f6f3ee,#1d2321);--line:light-dark(#1b1f1e,#e6ebe8);
---aloe:#4A7256;--clay:#E6A854;--ochre:#C85A3C;--rain:#3D6B8C}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121615);--ink:light-dark(#1b1f1e,#eef1ef);--soft:light-dark(#555c59,#b7bfbb);--card:light-dark(#f6f3ee,#1d2321);--line:light-dark(#1b1f1e,#e6ebe8);
+--aloe:#4A7256;--clay:#E6A854;--ochre:#C85A3C;--rain:#3D6B8C;--night:#16202a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-h1,h2,h3{font-family:Kalam,"Comic Sans MS",cursive;line-height:1.05;margin:0 0 .4em}
-h1{font-size:clamp(44px,8vw,76px)}
-h2{font-size:clamp(32px,4.5vw,46px)}
-h3{font-size:24px;margin-bottom:.2em}
-p{margin:0 0 .8em;max-width:68ch}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1100px;margin:0 auto}
-.cover{background:var(--rain);color:#fff}
-.cover .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center}
-.cover .sub{font-size:22px;max-width:30ch}
-.draft{display:inline-block;background:var(--clay);color:#1b1f1e;font-weight:800;padding:8px 14px;border-radius:10px;margin-top:10px;font-size:16px}
-.cover svg{width:100%;height:auto;display:block}
-.idea{background:var(--clay);color:#1b1f1e}
-.idea .big{font-family:Kalam,cursive;font-size:clamp(26px,3.4vw,36px);line-height:1.2;max-width:34ch;margin:0}
-.idea .q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
-.idea .q div{background:#fff;border:3px solid #1b1f1e;border-radius:22px 22px 22px 4px;padding:14px 18px;font-family:Kalam,cursive;font-size:26px;line-height:1.2}
-.idea .q small{display:block;font-family:Nunito,sans-serif;font-size:15px;color:#3b403e}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
-.step{background:var(--card);border:2.5px solid var(--line);border-radius:16px;padding:14px 16px;break-inside:avoid}
-.step svg{width:100%;height:110px;display:block;margin-bottom:6px}
-.step b{font-family:Kalam,cursive;font-size:23px;display:block;line-height:1.1;margin-bottom:4px}
-.step span{font-size:16px}
-.num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--ochre);color:#fff;font-weight:800;font-family:Nunito;font-size:17px;margin-right:8px;vertical-align:middle}
-.belem{margin-top:20px;border-left:8px solid var(--clay);padding:10px 18px;background:var(--card);border-radius:0 14px 14px 0;max-width:820px}
-.loop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
-.loop svg{width:100%;height:auto;display:block}
-.green{background:var(--aloe);color:#fff}
-.green .card{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.55)}
-.earn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
-.card{border-radius:16px;padding:14px 18px;break-inside:avoid}
-.card b{font-family:Kalam,cursive;font-size:23px;display:block;line-height:1.1;margin-bottom:4px}
-.pay{margin-top:18px;background:#fff;color:#1b1f1e;border-radius:16px;padding:16px 20px;break-inside:avoid}
-.pay b{font-family:Kalam,cursive;font-size:24px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.two svg{width:100%;height:auto;display:block;max-height:220px}
-ul{margin:.3em 0 .8em;padding-left:1.2em}
-li{margin-bottom:.35em}
-.kids{background:var(--ochre);color:#fff}
-.kids .wrap{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:28px;align-items:center}
-.kids svg{width:100%;height:auto;display:block}
-.open{background:var(--card)}
+h1,h2,h3{font-family:Kalam,"Comic Sans MS",cursive;line-height:1.05;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(48px,9vw,88px)}
+h2{font-size:clamp(32px,4.6vw,48px)}
+h3{font-size:clamp(23px,2.6vw,28px);margin:1.1em 0 .3em}
+p{margin:0 0 .8em;max-width:70ch}
+a{color:inherit;text-underline-offset:3px}
+ul{margin:.3em 0 .9em;padding-left:1.2em}li{margin-bottom:.4em;max-width:70ch}
+.band{padding-block:clamp(30px,4.5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+.lead{font-size:clamp(19px,2vw,22px);max-width:60ch}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:16px 18px;break-inside:avoid}
+.card b,.tag{font-family:Kalam,cursive;font-size:23px;display:block;line-height:1.1;margin-bottom:4px}
+.card p{font-size:16px;margin:0}
+.on-dark .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6);color:#fff}
+.on-dark a{color:#fff}
+/* cover */
+.cover{background:var(--night);color:#fff;padding-bottom:0}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px;align-items:end}
+.cover .sub{font-family:Kalam,cursive;font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:0 0 16px;color:var(--clay)}
+.draft{display:inline-block;background:var(--clay);color:#1b1f1e;font-weight:800;padding:9px 15px;border-radius:12px;font-size:15px;max-width:44ch;margin-bottom:22px}
+.cover .shot{border-radius:22px 22px 0 0;border:0;aspect-ratio:4/3}
+.cover .shot svg{position:absolute;inset:0;width:100%;height:100%}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:14px max(5vw,16px);background:var(--clay);scrollbar-width:thin}
+nav.scroll a{flex:none;text-decoration:none;font-weight:800;font-size:15px;color:#1b1f1e;border:2px solid #1b1f1e;border-radius:999px;padding:8px 14px;min-height:40px;display:inline-flex;align-items:center}
+nav.scroll a:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--rain);outline-offset:3px}
+/* picture slots */
+.shot{position:relative;margin:0;border:3px dashed var(--soft);border-radius:18px;overflow:hidden;background:var(--card);aspect-ratio:16/10;display:grid;place-items:center;text-align:center}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.shot .ph{padding:14px;font-size:15px;color:var(--soft);z-index:1}
+.shot .ph b{display:block;font-family:Kalam,cursive;font-size:24px;color:var(--ink);line-height:1.1}
+[data-img=s2s-logo] img{object-fit:contain;padding:8px}
+.shot.has-img{border-style:solid;border-color:var(--line)}
+figure.pic{margin:0;break-inside:avoid}
+figure.pic figcaption{font-size:15px;color:var(--soft);margin-top:8px}
+.on-dark figure.pic figcaption{color:#e8ecea}
+.on-dark .shot{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.55)}
+.on-dark .shot .ph,.on-dark .shot .ph b{color:#fff}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+.on-dark .note{color:#e8ecea}
+/* bands */
+.clay{background:var(--clay);color:#1b1f1e}
+.aloe{background:var(--aloe);color:#fff}
+.rain{background:var(--rain);color:#fff}
+.ochre{background:var(--ochre);color:#fff}
+.night{background:var(--night);color:#fff}
+.soft{background:var(--card)}
+.bubbles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.bubble{background:#fff;color:#1b1f1e;border:3px solid #1b1f1e;border-radius:24px 24px 24px 4px;padding:14px 18px;font-family:Kalam,cursive;font-size:clamp(24px,2.6vw,30px);line-height:1.15}
+.bubble small{display:block;font-family:Nunito,sans-serif;font-size:15px;color:#3b403e;margin-top:4px}
+.big-q{font-family:Kalam,cursive;font-size:clamp(28px,3.6vw,40px);line-height:1.15;max-width:30ch;margin:0 0 .5em}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0}
+.stat{border-top:4px solid var(--clay);padding-top:8px}
+.stat b{display:block;font-family:Kalam,cursive;font-size:clamp(36px,4.6vw,56px);line-height:1;color:var(--clay)}
+.stat span{font-size:15px}
+.truth{background:rgba(255,255,255,.12);border-left:8px solid var(--clay);border-radius:0 14px 14px 0;padding:12px 18px;max-width:780px}
+.scenes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+.scene{background:#fff;color:#1b1f1e;border-radius:16px;padding:14px 16px;break-inside:avoid}
+.scene b{font-family:Kalam,cursive;font-size:22px;line-height:1.1;display:block}
+.scene small{display:block;color:#5a615e;font-size:14px;margin-bottom:6px}
+.scene p{font-size:15px;margin:0 0 6px}
+.scene .l{font-weight:800;color:var(--ochre)}
+.tc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
+.role{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:14px}
+.role .card{border-top:8px solid var(--ochre)}
+.role .card:nth-child(2){border-top-color:var(--clay)}.role .card:nth-child(3){border-top-color:var(--aloe)}.role .card:nth-child(4){border-top-color:var(--rain)}.role .card:nth-child(5){border-top-color:var(--line)}
+.no li::marker{content:"✕  ";color:var(--ochre);font-weight:800}
+.rigrules li::marker{color:var(--clay)}
+.pill{display:inline-block;background:var(--ochre);color:#fff;border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px}
+/* rig */
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+.tier{break-inside:avoid}
+.tier h3{margin-top:12px}
+.tier .who{font-size:15px;margin:0 0 6px}
+.tier .thumb{width:100%;aspect-ratio:3/2;margin-top:10px}
+.tier .thumb .ph b{font-size:18px}
+.bars{margin:18px 0 8px;display:grid;gap:12px;max-width:820px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:12px;align-items:center}
+.bar .t{font-weight:800}
+.bar .r{height:44px;border-radius:10px;display:flex;align-items:center;padding:0 12px;font-weight:800;color:#1b1f1e;white-space:nowrap}
+.tbl{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:2px solid currentColor;vertical-align:top}
+th{font-family:Kalam,cursive;font-size:20px;font-weight:700}
+.on-dark th,.on-dark td{border-color:rgba(255,255,255,.45)}
+/* co-op */
+.coop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:center}
+.coop svg{width:100%;height:auto;display:block}
+svg .k{stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+svg text{font-family:Kalam,cursive;fill:currentColor}
+/* grounder flow */
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0;counter-reset:f}
+.flow div{background:#fff;color:#1b1f1e;border:2.5px solid #1b1f1e;border-radius:16px;padding:12px 14px;font-size:15px;counter-increment:f;position:relative;break-inside:avoid}
+.flow div::before{content:counter(f);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--rain);color:#fff;font-weight:800;font-size:15px;margin-bottom:6px}
+.flow b{display:block;font-family:Kalam,cursive;font-size:20px;line-height:1.1}
+.promise{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.promise .card{text-align:left}
+.promise svg{width:56px;height:56px;display:block;margin-bottom:4px}
+/* stamp door */
+.door svg{width:100%;height:auto;display:block}
+.stampcard{background:#fff8ea;color:#1b1f1e;border:3px solid #1b1f1e;border-radius:18px;padding:18px 20px;max-width:520px;box-shadow:8px 8px 0 #1b1f1e;transform:rotate(-1.2deg);break-inside:avoid}
+.stampcard h4{font-family:Kalam,cursive;font-size:30px;margin:0;line-height:1}
+.stampcard .meta{font-size:14px;margin:4px 0 12px}
+.stamps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.stamps span{aspect-ratio:1;border:2.5px dashed #1b1f1e;border-radius:50%;display:grid;place-items:center;font-family:Kalam,cursive;font-size:13px;text-align:center;line-height:1}
+.stamps span.on{border-style:solid;background:var(--ochre);color:#fff;transform:rotate(-8deg)}
+.stamps span.go{background:var(--aloe);color:#fff;border-style:solid}
+.stampcard .fine{font-size:13px;margin:12px 0 0}
+pre{background:#fff;color:#1b1f1e;border:2.5px solid #1b1f1e;border-radius:14px;padding:16px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;margin:0}
+.copy{font:800 15px Nunito,sans-serif;background:#1b1f1e;color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;margin-bottom:8px}
+/* culture */
+.past{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}
+.past .card b{font-size:22px}
+.quote{font-family:Kalam,cursive;font-size:clamp(26px,3.4vw,38px);line-height:1.15;max-width:28ch;margin:10px 0 6px}
+.safe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
+.safe .card svg{width:54px;height:54px;display:block;margin-bottom:6px}
 .qs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px;counter-reset:q}
-.qs div{border:2.5px dashed var(--line);border-radius:14px;padding:12px 16px;break-inside:avoid;counter-increment:q}
-.qs div::before{content:counter(q);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--rain);color:#fff;font-weight:800;font-size:15px;margin-right:8px}
-.ask{background:var(--rain);color:#fff;text-align:center}
-.ask .big{font-family:Kalam,cursive;font-size:clamp(30px,4.6vw,48px);line-height:1.15;max-width:26ch;margin:0 auto .5em}
-.notes{margin:22px auto 0;max-width:820px;background:#fff;border-radius:14px;height:190px;background-image:repeating-linear-gradient(#fff 0 36px,#c9d3dc 36px 38px);border:3px solid #fff}
-.foot{text-align:center;font-size:15px;color:var(--soft);padding:18px 16px 28px}
-svg .k{stroke:var(--line);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
-svg .kf{stroke:var(--line);stroke-width:4;stroke-linejoin:round}
-.cover svg .k,.green svg .k,.kids svg .k{stroke:#fff}
-.cover svg .kf,.kids svg .kf{stroke:#fff}
-svg text{font-family:Kalam,cursive;fill:var(--ink)}
-@media(max-width:720px){.cover .wrap,.loop,.two,.kids .wrap,.earn,.idea .q,.qs{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:440px){.steps{grid-template-columns:minmax(0,1fr)}}
+.qs div{border:2.5px dashed var(--line);border-radius:16px;padding:12px 16px;break-inside:avoid;counter-increment:q}
+.qs div::before{content:counter(q);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--rain);color:#fff;font-weight:800;font-size:15px;margin-right:8px}
+.next{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:14px}
+.next .card b{font-size:24px}
+.notes{margin:22px 0 0;max-width:860px;background:#fff;border-radius:14px;height:180px;background-image:repeating-linear-gradient(#fff 0 36px,#c9d3dc 36px 38px);border:3px solid #fff}
+.src{columns:2;column-gap:32px;font-size:15px;padding-left:1.1em}
+.src li{break-inside:avoid}
+.foot{text-align:center;font-size:14px;color:var(--soft);padding:18px 16px 30px}
+@media(max-width:980px){.role{grid-template-columns:repeat(3,minmax(0,1fr))}.scenes,.tiers,.safe,.past,.promise,.next{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.cover .wrap,.grid2,.coop,.bubbles,.tc,.qs{grid-template-columns:minmax(0,1fr)}.grid3,.role,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.src{columns:1}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.scenes,.tiers,.safe,.past,.promise,.next,.grid3,.role,.flow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:2px solid currentColor}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:800}.stack td:empty{display:none}}
 @media print{
   @page{size:A4;margin:10mm}
   :root{color-scheme:light}
-  body{font-size:12pt;background:#fff;color:#1b1f1e}
-  .band{padding:9mm 8mm}
+  body{font-size:11pt;background:#fff;color:#1b1f1e}
+  nav.scroll,.copy{display:none}
+  .band{padding:8mm 7mm}
   .pb{break-before:page}
-  h1{font-size:46pt}h2{font-size:28pt}
-  .cover .wrap,.loop,.two,.kids .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .earn,.qs,.idea .q{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .step svg{height:80px}
-  .notes{height:150px}
-  .foot{color:#5a615e}
+  h1{font-size:48pt}h2{font-size:26pt}h3{font-size:16pt}
+  .cover .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+  .tiers,.scenes,.safe,.past,.promise,.next{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .role,.flow{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .grid2,.coop,.bubbles,.tc,.qs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .src{columns:2;font-size:9pt}
+  .notes{height:140px}
 }
+
+/* mobile hardening */
+img,svg{max-width:100%}
+h1,h2,h3,p,li,td,.card,.scene,.bubble{overflow-wrap:break-word}
+.stat b{font-size:clamp(28px,4.6vw,56px)}
+.bar .r{min-width:max-content}
+.door-m{display:none}
+.door-m div{background:rgba(255,255,255,.12);border:2.5px solid #fff;border-radius:16px;padding:12px 16px}
+.door-m b{display:block;font-family:Kalam,cursive;font-size:22px;line-height:1.1}
+.door-m .mid{background:var(--clay);color:#1b1f1e;border-color:#1b1f1e;text-align:center}
+.door-m .arrow{border:0;background:none;padding:2px 0;text-align:center;font-family:Kalam,cursive;font-size:26px;line-height:1}
+@media(max-width:620px){
+ body{font-size:16px}
+ .door svg{display:none}
+ .door-m{display:grid;gap:4px}
+ .stampcard{transform:none;box-shadow:5px 5px 0 #1b1f1e;padding:14px}
+ .stamps{gap:6px}
+ .stamps span{font-size:12px}
+ pre{font-size:12.5px;padding:12px}
+ .coop svg{max-width:340px;margin:0 auto}
+ .cover .shot{border-radius:16px 16px 0 0}
+ .bar .r{height:38px}
+ .truth{border-left-width:6px}
+}
+@media(max-width:460px){.stats{gap:10px}}
+@media print{.door-m{display:none}.door svg{display:block}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
-<section class="band cover">
+<header class="band cover on-dark">
  <div class="wrap">
   <div>
    <h1>Straatklank</h1>
-   <p class="sub">A street culture scene where neighbours get ready together, through their own sound, their own artists and their own stories.</p>
-   <p>For Jits, from Deon · December 2026</p>
-   <span class="draft">The ResilientSA board hasn't agreed this yet, and your ideas can change all of it.</span>
+   <p class="sub">An invitation to Jits</p>
+   <p class="lead">We’d like you to help shape a street culture scene where neighbours in Delft, Piketberg and Piket-Bo-Berg get ready together, through their own sound, their own artists and their own stories.</p>
+   <span class="draft">Conversation draft from Deon, following up our meeting on Sunday 20 December 2026. The ResilientSA board hasn’t agreed any of it yet, and there are no amounts in it on purpose. “Straatklank” is a placeholder name until you and local artists choose the real one.</span>
   </div>
-  <svg viewBox="0 0 600 360" role="img" aria-label="A painted DJ booth at a night gathering, with speakers, string lights and stick figures dancing">
-   <path d="M20 40 Q150 75 300 48 T580 44" class="k" style="stroke-width:2.5"/>
-   <g fill="#E6A854"><circle cx="70" cy="58" r="7"/><circle cx="130" cy="66" r="7"/><circle cx="190" cy="66" r="7"/><circle cx="250" cy="56" r="7"/><circle cx="350" cy="44" r="7"/><circle cx="410" cy="42" r="7"/><circle cx="470" cy="44" r="7"/><circle cx="530" cy="44" r="7"/></g>
-   <rect x="215" y="88" width="170" height="92" rx="8" fill="#2e5470" class="kf" style="stroke-width:3"/>
-   <g class="k" style="stroke-width:2.5"><circle cx="255" cy="118" r="7"/><path d="M255 125v18m0 0l-7 14m7-14l7 14m-7-10l-9-8m9 8l9-8"/><circle cx="300" cy="114" r="7"/><path d="M300 121v18m0 0l-7 14m7-14l7 14m-7-10l-10-10m10 10l10-10"/><circle cx="345" cy="118" r="7"/><path d="M345 125v18m0 0l-7 14m7-14l7 14m-7-10l-9-8m9 8l9-8"/></g>
-   <circle cx="300" cy="190" r="13" fill="#3D6B8C" class="kf"/>
-   <path d="M300 203v22M300 210l-18-16M300 210l18-16" class="k"/>
-   <path d="M220 230 L380 230 L362 310 L238 310 Z" fill="#E6A854" class="kf"/>
-   <path d="M232 258 l14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14 14-14 14 14" class="k" style="stroke:#C85A3C;stroke-width:5"/>
-   <path d="M242 288 h116" class="k" style="stroke:#4A7256;stroke-width:6"/>
-   <rect x="250" y="220" width="100" height="10" rx="3" fill="#1b1f1e"/>
-   <g class="kf" fill="#1b1f1e"><rect x="130" y="210" width="60" height="100" rx="6"/><rect x="410" y="210" width="60" height="100" rx="6"/></g>
-   <g fill="none" stroke="#E6A854" stroke-width="4"><circle cx="160" cy="240" r="13"/><circle cx="160" cy="282" r="19"/><circle cx="440" cy="240" r="13"/><circle cx="440" cy="282" r="19"/></g>
-   <path d="M10 312 H590" class="k"/>
-   <g class="k">
-    <circle cx="60" cy="236" r="12"/><path d="M60 248v34m0 0l-14 28m14-28l16 26m-16-48l-20-22m20 22l22-20"/>
-    <circle cx="530" cy="232" r="12"/><path d="M530 244v34m0 0l-16 30m16-30l12 30m-12-56l-22 14m22-14l20-24"/>
-    <circle cx="100" cy="262" r="9"/><path d="M100 271v22m0 0l-9 18m9-18l9 18m-9-16l-14-12m14 12l14-12"/>
-    <circle cx="500" cy="262" r="9"/><path d="M500 271v22m0 0l-9 18m9-18l9 18m-9-16l-15 8m15-8l14-14"/>
-   </g>
+  <figure class="shot" data-img="4a" aria-label="Picture slot 4a: the ideal rig at a big night">
+   <svg viewBox="0 0 640 480" role="img" aria-label="Sketch of a painted DJ booth raised on a lift, with LED screens, speaker towers, smoke and a dancing crowd at night">
+    <rect width="640" height="480" fill="#16202a"/>
+    <path d="M0 360 Q320 330 640 360 V480 H0Z" fill="#0f171f"/>
+    <g fill="#3D6B8C" opacity=".55"><circle cx="120" cy="300" r="70"/><circle cx="520" cy="290" r="80"/><circle cx="320" cy="250" r="60"/></g>
+    <path d="M90 60 L250 230 M550 60 L390 230" stroke="#E6A854" stroke-width="14" opacity=".35" stroke-linecap="round"/>
+    <rect x="180" y="40" width="280" height="110" rx="8" fill="#3D6B8C" stroke="#fff" stroke-width="3"/>
+    <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="270" cy="80" r="9"/><path d="M270 89v26m0 0l-10 18m10-18l10 18m-10-14l-14-12m14 12l14-12"/><circle cx="370" cy="80" r="9"/><path d="M370 89v26m0 0l-10 18m10-18l10 18m-10-14l-14-16m14 16l14-16"/></g>
+    <path d="M250 190 L390 190 L374 250 L266 250Z" fill="#E6A854" stroke="#fff" stroke-width="3"/>
+    <path d="M262 214 l12-12 12 12 12-12 12 12 12-12 12 12 12-12 12 12 12-12" stroke="#C85A3C" stroke-width="5" fill="none"/>
+    <rect x="272" y="226" width="96" height="14" rx="3" fill="#16202a" stroke="#E6A854" stroke-width="2"/>
+    <circle cx="320" cy="170" r="11" fill="#3D6B8C" stroke="#fff" stroke-width="3"/>
+    <path d="M320 181v12M320 186l-16-12M320 186l16-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M280 252 L360 252 M290 252 L350 330 M350 252 L290 330 M280 330 H360" stroke="#c9d3dc" stroke-width="5" fill="none"/>
+    <g fill="#0b0f13" stroke="#fff" stroke-width="2.5"><rect x="60" y="210" width="70" height="140" rx="6"/><rect x="510" y="210" width="70" height="140" rx="6"/></g>
+    <g fill="none" stroke="#E6A854" stroke-width="4"><circle cx="95" cy="250" r="16"/><circle cx="95" cy="305" r="24"/><circle cx="545" cy="250" r="16"/><circle cx="545" cy="305" r="24"/></g>
+    <g stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round">
+     <circle cx="170" cy="380" r="13"/><path d="M170 393v34m0 0l-14 30m14-30l16 28m-16-50l-22-22m22 22l24-22"/>
+     <circle cx="250" cy="392" r="12"/><path d="M250 404v30m0 0l-12 26m12-26l12 26m-12-44l-18 12m18-12l20-20"/>
+     <circle cx="400" cy="388" r="12"/><path d="M400 400v32m0 0l-14 28m14-28l14 28m-14-48l-22-18m22 18l22-6"/>
+     <circle cx="480" cy="378" r="13"/><path d="M480 391v34m0 0l-16 30m16-30l12 30m-12-56l-24 14m24-14l22-26"/>
+    </g>
+   </svg>
+   <span class="ph" hidden></span>
+  </figure>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#why">Why you</a><a href="#roots">Where it comes from</a><a href="#role">Your part</a><a href="#rig">The rig</a><a href="#coop">Co-ops</a><a href="#s2s">South to South</a><a href="#open">Open to everyone</a><a href="#culture">Protecting the culture</a><a href="#ask">Your view</a><a href="#next">Next</a>
+</nav>
+
+<section class="band" id="why">
+ <div class="wrap grid2">
+  <div>
+   <h2>Why we came to you first</h2>
+   <p>You’ve spent years making people proud of how they speak. You were part of Afrikaaps in 2010, the stage show and film that told Kaaps’s own history, and you’ve carried that voice to the Netherlands and to Aotearoa New Zealand. Your Afrikaaps verse on Victory’s Song this year is exactly the kind of work Straatklank needs: local language, real history, and a bridge to other places that doesn’t water anything down.</p>
+   <p>Straatklank only works if it comes from someone the streets already know and respect, with a proven track record. That’s why we came to you before anything was decided.</p>
+  </div>
+  <div>
+   <h2>ResilientSA in a few lines</h2>
+   <p>ResilientSA is a non-profit company in Cape Town that helps neighbours get ready together before a crisis comes. Small groups of neighbours, called cells, come together in a local area called a node. Pilots start in three nodes: Delft, Piketberg (the town) and Piket-Bo-Berg (the farms), with Charles George (Home of Compassion) and Deidré Eigelaar (Germinate) as local hosts and fellow directors, alongside Deon and Claire Hanns.</p>
+   <p>Two rules shape everything. Communities ask us in; we never go looking for them. And people need us less over time: success is a community that carries on without us.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band clay">
+ <div class="wrap">
+  <p class="big-q">Straatklank is how a community first meets ResilientSA, through something it already loves. Every night asks two questions.</p>
+  <div class="bubbles">
+   <div class="bubble">“Wat het jy klaar?”<small>What do you already have? People pin one thing they could offer a neighbour on the gift wall: a skill, a tool, some space or some time.</small></div>
+   <div class="bubble">“Wie hou dit vir ons straat?”<small>Who’ll hold this for our street? Anyone who wants to go further joins on their phone, answers three short questions, and starts or joins a cell nearby.</small></div>
+  </div>
+  <p style="margin-top:18px">The cards are counted, never named, and go onto a map of what the neighbourhood already has. So a good night doesn’t just entertain people. It shows a street what it already has, and gives it a first way to use it together.</p>
+  <p style="margin-top:4px"><b>On screen too.</b> At big nights, LED screens on the artists’ stage and the DJ booth could show offers live: people scan a code with their phones to add what they can offer, and the DJ chooses what goes up. The paper wall stays, because not everyone has a phone or data. And the screens show only what people bring, never names, addresses, who is away from home or who holds which street, because that could tell the wrong person which houses stand empty.</p>
+ </div>
+</section>
+
+<section class="band aloe on-dark pb" id="roots">
+ <div class="wrap">
+  <h2>Where Straatklank comes from</h2>
+  <p class="lead">It borrows from street music scenes that grew from the ground up and kept going for years. They share three things: the music is given away, the nights pay for themselves, and the money stays in many local hands.</p>
+  <h3>Belém, Brazil: give the music away, let the night pay</h3>
+  <p>Tecnobrega crews hand out their music free as an advert for their parties. Sound-system crews called aparelhagens play huge street parties, paid for by the door, live recordings sold on the night, food and drink sellers, and shout-outs. A 2006 study by the Getúlio Vargas Foundation counted:</p>
+  <div class="stats">
+   <div class="stat"><b>~700</b><span>sound systems</span></div>
+   <div class="stat"><b>4,000+</b><span>people working for them</span></div>
+   <div class="stat"><b>R$8m</b><span>a month, about, in the market</span></div>
+   <div class="stat"><b>400 vs 40</b><span>albums a year from the scene, against about 40 CDs by Brazilian acts from the four major labels</span></div>
+  </div>
+  <p>In 2022 the state of Pará declared the aparelhagens part of its cultural heritage.</p>
+  <p class="truth">You may hear that Belém’s music industry outperformed the US. That isn’t true, and we don’t use it. The real numbers are strong enough: a whole economy, with no record label, built by people the industry ignored.</p>
+  <h3>Other scenes, and what each one teaches</h3>
+  <div class="scenes" id="scenes"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid2">
+  <div>
+   <h2>Why the name</h2>
+   <p>Straatklank means street sound. The sound belongs to the street, not to a brand, an organisation or a star. Each place names its own crew and its own night, and Straatklank is only a working name until you and local artists have tested it. It may be better in Kaaps, and you’re the right person to say.</p>
+   <figure class="pic"><div class="shot" data-img="N2" style="aspect-ratio:3/2"><span class="ph"><b>Picture N2</b>The working name painted on the booth</span></div><figcaption>How the name could look on the booth. AI-made impression.</figcaption></figure>
+  </div>
+  <div>
+   <h2>What it takes, and what it changes</h2>
+   <div class="tc">
+    <div class="card"><b>Takes from Belém</b><p>Free music, nights that pay their way, a rig at the centre and a painted booth that becomes the scene’s look.</p></div>
+    <div class="card"><b>Takes from gqom</b><p>Taxis, gaatjies and local shops as the way the sound travels. Taxi associations stay out for now, to keep it free of politics.</p></div>
+    <div class="card"><b>Changes after amapiano and gqom</b><p>Written credits and fair splits before any track goes out, and the name and the rig held locally.</p></div>
+    <div class="card"><b>Changes after Kingston and baile funk</b><p>Start on safe ground (halls, schools, church yards, parks) with permits sorted early, and move to the street only once the crew and the neighbours are ready.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band soft pb" id="role">
+ <div class="wrap">
+  <h2>The part we hope you’ll play</h2>
+  <p class="lead">We’re asking you, in your own name, to be Straatklank’s creative lead for the first round in Delft and Piketberg: to shape the sound, grow a local crew in each place, look after the rig, and then step back so the scene carries on without you. ResilientSA’s working title for this is Creative Campaign Lead.</p>
+  <div class="role">
+   <div class="card"><b>Shape the sound</b><p>Lead the music and feel of the park jams and the big nights, with your own crew: artists and producers you trust.</p></div>
+   <div class="card"><b>Make the recordings</b><p>In the four to six weeks before a big night, work with local artists on short tracks and stories in their own language. Paid, credited and shared free.</p></div>
+   <div class="card"><b>Grow the local crew</b><p>Coach a new local staging and events crew in each place, side by side with yours, until it can run a night on its own.</p></div>
+   <div class="card"><b>Keep the rig safe</b><p>Your crew runs and looks after the rig at every event, so it’s always ready and nobody gets hurt.</p></div>
+   <div class="card"><b>Help write the rules</b><p>Help set the fair-pay splits, the stamp card and the culture safeguards, so they work on the street and not just on paper.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:26px">
+   <div>
+    <h3>What you wouldn’t be asked to do</h3>
+    <ul class="no">
+     <li>Raise money from the community, or sell ResilientSA to anyone.</li>
+     <li>Go looking for communities. A host always invites us first.</li>
+     <li>Run the cells or the neighbourhood work after the night. Cell stewards and ResilientSA do that.</li>
+     <li>Give up any rights to your own music, name or style.</li>
+    </ul>
+    <h3>How you’d be paid</h3>
+    <p>A fee for your creative lead work, agreed with the ResilientSA board and written into our funding proposal, so it doesn’t depend on ticket sales. Your crew is paid too. Because you’d work closely with Deon, your role is recorded openly as a related-party matter and decided by the board, with Deon stepping out of that decision. That protects you as much as it protects us.</p>
+   </div>
+   <div>
+    <h3>Your crew and the rig</h3>
+    <ul class="rigrules">
+     <li>ResilientSA owns the rig. Delft and Piketberg borrow or hire it. It’s never sold.</li>
+     <li>Your crew manages it, looks after it and always goes with it. You don’t pay for it.</li>
+     <li>Your crew can use the rig for its own events and earn from them, which helps make up for looking after it. The main Delft and Piketberg events always get first booking.</li>
+     <li>When a local crew hires the rig, it pays less than a commercial company would, your crew runs it, and you could add a handling fee. You know what crews pay today, so we’d like your help setting fair hire prices.</li>
+     <li>Local crews get rigs of their own once they form a co-op.</li>
+    </ul>
+    <h3>Stepping back</h3>
+    <p>The test is simple: can a local crew run its second, third or later night without you? We don’t know yet how many nights that takes, and you decide how long the hand-holding lasts. When a crew stands on its own, that’s your legacy. After that you’d come back as a guest, a mentor or a headliner, on your terms.</p>
+    <p><span class="pill">Yours stays yours</span> Your music, name and style stay yours. Anything we share, we share only with your yes and your credit. The stamp card is your idea and is credited to you wherever it’s used.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band night on-dark pb" id="rig">
+ <div class="wrap">
+  <h2>The rig grows with the scene</h2>
+  <p class="lead">Free park jams run on a lean kit a few people can carry. Big nights bring out the full rig and the painted booth. The pictures are AI-made impressions to show the idea, not real events or real equipment quotes.</p>
+  <div class="tiers" id="tiers"></div>
+  <h3 style="margin-top:34px">The artists’ stage and the dance floor</h3>
+  <div class="grid2">
+   <figure class="pic"><div class="shot" data-img="5"><span class="ph"><b>Picture 5</b>The artists’ stage and the dance floor at a big night</span></div><figcaption>A raised stage for MCs, poets and singers, and a ground-level floor for dance battles, with room around it for the crowd.</figcaption></figure>
+   <figure class="pic"><div class="shot" data-img="6"><span class="ph"><b>Picture 6</b>A full night in Piketberg</span></div><figcaption>The same full night rig on a sports field in Piketberg, under the mountain.</figcaption></figure>
+  </div>
+  <h3 style="margin-top:34px">What a rig is worth</h3>
+  <p>The rig is the most valuable thing the scene owns. Two top speakers and two bass speakers alone come to:</p>
+  <div class="bars">
+   <div class="bar"><span class="t">Budget brands</span><div class="r" style="width:28.4%;background:var(--clay)">about R33,000</div></div>
+   <div class="bar"><span class="t">Professional brands</span><div class="r" style="width:100%;background:var(--clay)">about R116,000</div></div>
+  </div>
+  <p>That’s before the mixer, decks, mics, cables, cases, a trailer, the booth and its own power. So a rig that can carry a big night is worth tens of thousands of rand at the very least, and well into six figures with good speakers and a battery. That’s why it stays with ResilientSA, always travels with your crew, and is looked after carefully.</p>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>Part</th><th>Budget brand, each</th><th>Professional brand, each</th></tr></thead>
+   <tbody>
+    <tr><td>Top speaker, 15 inch, powered</td><td><a href="https://www.bobshop.co.za/behringer-eurolive-b115d-1000w-15-inch-powered-speaker-each/p/641666347">R6,813 (Behringer B115D)</a></td><td><a href="https://www.pricecheck.co.za/offers/252442486/JBL+PRX915+15-INCH+Powered+Loudspeaker">R27,599 (JBL PRX915)</a></td></tr>
+    <tr><td>Bass speaker, 18 inch, powered</td><td><a href="https://www.stationvibration.co.za/products/behringer-dr18sub">R9,500 (Behringer DR18SUB)</a></td><td><a href="https://www.stationvibration.co.za/collections/jbl-professional/products/jbl-professional-prx918xlf">R30,500 (JBL PRX918XLF)</a></td></tr>
+    <tr><td>Battery power station, 3,600 Wh</td><td></td><td><a href="https://hificorp.co.za/ecoflow-delta-pro-portable-power-station">R59,999 (EcoFlow Delta Pro)</a></td></tr>
+   </tbody>
+  </table></div>
+  <p class="note">Prices from South African music and electronics shops, read in December 2026. We’d value your view on what crews really pay.</p>
+ </div>
+</section>
+
+<section class="band rain on-dark" id="coop">
+ <div class="wrap coop">
+  <svg viewBox="0 0 420 380" role="img" aria-label="Three nested circles: local crew co-ops inside a regional co-op inside a possible national co-op">
+   <circle cx="210" cy="190" r="178" fill="rgba(255,255,255,.08)" class="k" stroke-dasharray="10 10" style="stroke:#fff"/>
+   <circle cx="210" cy="208" r="128" fill="rgba(230,168,84,.35)" class="k" style="stroke:#fff"/>
+   <g fill="#E6A854" stroke="#fff" stroke-width="3"><circle cx="158" cy="222" r="48"/><circle cx="262" cy="222" r="48"/></g>
+   <g style="color:#fff" font-size="22" text-anchor="middle"><text x="210" y="40">National, maybe later</text><text x="210" y="118">Regional co-op</text></g>
+   <g fill="#1b1f1e" font-size="19" text-anchor="middle"><text x="158" y="218">Delft</text><text x="158" y="240">crew</text><text x="262" y="218">Piketberg</text><text x="262" y="240">crew</text></g>
   </svg>
- </div>
-</section>
-
-<section class="band idea">
- <div class="wrap">
-  <h2>The idea</h2>
-  <p class="big">ResilientSA helps neighbours get ready together before a crisis comes. Straatklank is how a community meets us: through something it already loves.</p>
-  <div class="q">
-   <div>"Wat het jy klaar?"<small>What do you already have? The one question the night asks.</small></div>
-   <div>"Wie hou dit vir ons straat?"<small>Who'll hold this for our street? The one small step it offers.</small></div>
-  </div>
- </div>
-</section>
-
-<section class="band">
- <div class="wrap two">
   <div>
-   <h2>Why you</h2>
-   <p>You tell our streets' stories in their own language, and people trust your voice. Straatklank only works if it comes from someone the streets already believe in. That's why we came to you first, before anything was decided.</p>
-  </div>
-  <div>
-   <h2>Who we are</h2>
-   <p>ResilientSA is a non-profit company in Cape Town that helps neighbours get ready together before a crisis. It's starting pilots in Delft and Piketberg.</p>
-   <p>Deon Hanns started it, with fellow directors Claire Hanns, Charles George (Home of Compassion, Delft) and Deidr&eacute; Eigelaar (Germinate, Piketberg).</p>
-   <p><b>Reach Deon:</b> deon@resilientsa.org &middot; resilientsa.org</p>
-  </div>
- </div>
-</section>
-
-<section class="band pb">
- <div class="wrap">
-  <h2>How it grows: from park jam to big night</h2>
-  <p>Free jams build the crowd. The big night brings neighbours together. The street keeps it going.</p>
-  <div class="steps">
-   <div class="step">
-    <svg viewBox="0 0 200 110" aria-hidden="true"><path d="M20 95V55l35-28 35 28v40Z" fill="#E6A854" class="kf"/><rect x="45" y="70" width="18" height="25" fill="#fff" class="kf"/><path d="M110 20h80v40h-50l-15 14v-14h-15Z" fill="#fff" class="kf"/><path d="M128 40h44" class="k"/><circle cx="105" cy="70" r="8" class="k"/><path d="M105 78v14m0 0l-7 12m7-12l7 12m-7-9l10-12" class="k"/></svg>
-    <b><span class="num">1</span>Someone asks us in</b><span>A pastor, an aunty or an artist invites us. We never come uninvited.</span>
-   </div>
-   <div class="step">
-    <svg viewBox="0 0 200 110" aria-hidden="true"><rect x="20" y="55" width="62" height="38" rx="4" fill="#3D6B8C" class="kf"/><path d="M12 98h78" class="k"/><path d="M120 40a12 12 0 0 1 24 0v18a12 12 0 0 1-24 0Z" fill="#E6A854" class="kf"/><path d="M132 70v24m-14 0h28" class="k"/><path d="M168 30l14-6v28M168 30v26" class="k"/><circle cx="164" cy="58" r="5" fill="#1b1f1e"/><circle cx="178" cy="54" r="5" fill="#1b1f1e"/></svg>
-    <b><span class="num">2</span>Local tracks</b><span>Local producers and artists make the music. Paid, credited and shared free.</span>
-   </div>
-   <div class="step">
-    <svg viewBox="0 0 200 110" aria-hidden="true"><circle cx="40" cy="40" r="22" fill="#4A7256" class="kf"/><path d="M40 62v38" class="k"/><circle cx="105" cy="38" r="9" class="k"/><path d="M105 47v22m0 0l-12 26m12-26l10 26m-10-44l-16-14m16 14l18-10" class="k"/><circle cx="150" cy="42" r="9" class="k"/><path d="M150 51v22m0 0l-14 24m14-24l14 22m-14-40l-18 8m18-8l16-18" class="k"/><path d="M10 100h180" class="k"/></svg>
-    <b><span class="num">3</span>Park jams and battles</b><span>Free, after school and on Saturdays, in parks, schools, church halls and sports fields, on a small kit.</span>
-   </div>
-   <div class="step">
-    <svg viewBox="0 0 200 110" aria-hidden="true"><rect x="14" y="30" width="34" height="66" rx="4" fill="#1b1f1e"/><rect x="152" y="30" width="34" height="66" rx="4" fill="#1b1f1e"/><path d="M70 50h60l-10 46H80Z" fill="#E6A854" class="kf"/><path d="M78 68l8-8 8 8 8-8 8 8 8-8 8 8" class="k" style="stroke:#C85A3C"/><circle cx="100" cy="30" r="9" class="k"/><path d="M100 39v10" class="k"/><path d="M8 100h184" class="k"/></svg>
-    <b><span class="num">4</span>The big night</b><span>The full rig and the painted booth. Paid tickets, local vendors, the crowd the jams built.</span>
-   </div>
-   <div class="step">
-    <svg viewBox="0 0 200 110" aria-hidden="true"><rect x="20" y="12" width="160" height="86" rx="6" fill="#fff" class="kf"/><g class="kf" fill="#E6A854"><rect x="34" y="24" width="30" height="24"/><rect x="74" y="24" width="30" height="24"/><rect x="114" y="24" width="30" height="24"/><rect x="54" y="60" width="30" height="24"/><rect x="94" y="60" width="30" height="24"/><rect x="134" y="60" width="30" height="24"/></g><path d="M44 40l4-8 4 8M86 36h8M126 32v10M64 74h10M108 68v10M144 72h8" class="k" style="stroke-width:3"/></svg>
-    <b><span class="num">5</span>The gift wall</b><span>People pin up one thing they could offer a neighbour. No names, no rankings.</span>
-   </div>
-   <div class="step">
-    <svg viewBox="0 0 200 110" aria-hidden="true"><g class="kf" fill="#E6A854"><path d="M20 70l18-14 18 14v22H20Z"/><path d="M80 70l18-14 18 14v22H80Z"/><path d="M140 70l18-14 18 14v22h-36Z"/></g><path d="M56 80h24M116 80h24" class="k" style="stroke:#4A7256;stroke-width:5"/><circle cx="98" cy="24" r="9" class="k"/><path d="M98 33v12m0-8l14-14" class="k"/></svg>
-    <b><span class="num">6</span>Streets carry on</b><span>Neighbours start small street groups. A local crew from that area, the staging and events crew, runs the next night on its own. This is a new local crew, not Jits's crew.</span>
-   </div>
-  </div>
-  <div class="belem"><b>Where the idea comes from.</b> In Belém, Brazil, sound-system crews give their music away free and the nights pay their way. We borrow the idea, not the forms.</div>
- </div>
-</section>
-
-<section class="band">
- <div class="wrap loop">
-  <svg viewBox="0 0 420 380" role="img" aria-label="A loop: producers make mixes, artists record and perform, taxis guards and shops play the sound, places get shout-outs, crowds come to the jams and nights">
-   <circle cx="210" cy="190" r="128" fill="none" class="k" style="stroke-dasharray:4 12"/>
-   <path d="M330 140 l12 -6 -2 13" class="k"/>
-   <circle cx="210" cy="190" r="42" fill="#C85A3C"/>
-   <text x="210" y="186" text-anchor="middle" style="fill:#fff;font-size:20px">the local</text><text x="210" y="208" text-anchor="middle" style="fill:#fff;font-size:20px">sound</text>
-   <g font-size="19">
-    <rect x="140" y="26" width="140" height="56" rx="14" fill="#E6A854" class="kf" style="stroke-width:3"/><text x="210" y="50" text-anchor="middle" style="fill:#1b1f1e">Producers</text><text x="210" y="72" text-anchor="middle" style="fill:#1b1f1e;font-size:16px">make the mixes</text>
-    <rect x="290" y="120" width="124" height="56" rx="14" fill="#E6A854" class="kf" style="stroke-width:3"/><text x="352" y="144" text-anchor="middle" style="fill:#1b1f1e">Artists</text><text x="352" y="166" text-anchor="middle" style="fill:#1b1f1e;font-size:16px">record, perform</text>
-    <rect x="252" y="270" width="160" height="56" rx="14" fill="#E6A854" class="kf" style="stroke-width:3"/><text x="332" y="294" text-anchor="middle" style="fill:#1b1f1e">Taxis, gaatjies, shops</text><text x="332" y="316" text-anchor="middle" style="fill:#1b1f1e;font-size:16px">play it every day</text>
-    <rect x="8" y="270" width="160" height="56" rx="14" fill="#E6A854" class="kf" style="stroke-width:3"/><text x="88" y="294" text-anchor="middle" style="fill:#1b1f1e">Shout-outs</text><text x="88" y="316" text-anchor="middle" style="fill:#1b1f1e;font-size:16px">for places that play it</text>
-    <rect x="6" y="120" width="124" height="56" rx="14" fill="#E6A854" class="kf" style="stroke-width:3"/><text x="68" y="144" text-anchor="middle" style="fill:#1b1f1e">Crowds</text><text x="68" y="166" text-anchor="middle" style="fill:#1b1f1e;font-size:16px">at jams, nights</text>
-   </g>
-  </svg>
-  <div>
-   <h2>The sound loop</h2>
-   <p>Local producers make the mixes for local artists. Taxi drivers, taxi guards (gaatjies) and local shops play the sound every day, and the places that play it get shout-outs on the night. The crowd grows, and it comes back to the artists.</p>
-   <p>This is how a scene pays for itself: social value and money that stay on the street.</p>
-   <p><b>Your music stays yours.</b> Artists and producers keep the rights to their tracks. ResilientSA only shares what they agree to, and always credits them.</p>
-  </div>
- </div>
-</section>
-
-<section class="band green pb">
- <div class="wrap">
-  <h2>Who earns what</h2>
-  <p>A first sketch for us to fix together. No amounts yet: those come with your help and the board's.</p>
-  <div class="earn">
-   <div class="card"><b>Artists and DJs</b>Paid from ticket money at the big nights, split by a written agreement made before the night.</div>
-   <div class="card"><b>Producers</b>Paid by the artists they make mixes for.</div>
-   <div class="card"><b>Dance crews</b>An artist who books a dance crew pays them, on their own deal. We'd suggest a one-page agreement and a minimum fee for paid nights.</div>
-   <div class="card"><b>Battle dancers</b>Prizes, bragging rights, and a share of any merch that uses their name, crew or moves. Open battles stay free.</div>
-   <div class="card"><b>Local vendors</b>Keep what they take selling food, drinks and merch on the night.</div>
-   <div class="card"><b>The local crew</b>The local staging and events crew earns from the nights it works, out of the same ticket split. Later it can become its own co-op.</div>
-  </div>
-  <div class="pay"><b>Paying at the door, without cash risk</b><br>A tap-to-pay card machine paid straight into the local crew's account. Bank cards and SASSA cards work, and no cash box sits around at night. A few trusted spaza shops could sell tickets for people without cards, and a WhatsApp payment link lets people buy ahead.</div>
- </div>
-</section>
-
-<section class="band">
- <div class="wrap two">
-  <div>
-   <h2>The rig</h2>
-   <svg viewBox="0 0 400 200" aria-hidden="true"><path d="M40 150h220l10-30H50Z" fill="#E6A854" class="kf"/><circle cx="80" cy="165" r="14" fill="#fff" class="kf"/><circle cx="230" cy="165" r="14" fill="#fff" class="kf"/><rect x="70" y="60" width="50" height="60" rx="5" fill="#1b1f1e"/><rect x="130" y="60" width="50" height="60" rx="5" fill="#1b1f1e"/><path d="M190 120l40-60h50l-40 60Z" fill="#3D6B8C" class="kf"/><path d="M205 98h50M218 78h50" class="k" style="stroke:#fff;stroke-width:2"/><circle cx="320" cy="70" r="12" class="k"/><path d="M320 82v40m0 0l-14 30m14-30l14 30m-14-60l-30 10m30-10l26 6" class="k"/><path d="M10 182h380" class="k"/></svg>
+   <h2>Co-ops keep the scene in local hands</h2>
+   <p>The rig and the first nights start with ResilientSA, but the plan is for the scene to end up owned by the people who make it.</p>
    <ul>
-    <li>ResilientSA owns the rig. Delft and Piketberg borrow it. It is never sold.</li>
-    <li>Your crew manages it, looks after it and always goes with it. You don't pay for it.</li>
-    <li>Your crew can also use the rig for its own events and earn from them, which helps make up for the work of managing it. The main Delft and Piketberg events always get first booking.</li>
-    <li>Your fee is agreed with the board and goes into our funding proposal.</li>
-    <li>When a local crew hires the rig, it pays less than a commercial hire company, your crew runs it, and you could add a handling fee.</li>
-    <li>Local crews get rigs of their own once they form a co-op.</li>
+    <li><b>Local crew co-op:</b> once a crew has at least five steady members who want it, it registers as its own worker co-op. One member, one vote, and they share what the work earns. In time it gets its own rig.</li>
+    <li><b>Regional co-op:</b> two or more local co-ops form a secondary co-op to share bookings, buy gear in bulk, pool rigs and set common rules, like fair splits and how outsiders may use the scene’s sound and footage.</li>
+    <li><b>National co-op, possibly later:</b> regional co-ops could join one national co-op that holds the scene’s name for everyone.</li>
+   </ul>
+   <p>A co-op belongs to its members, so an outside company can’t simply buy it. Anyone who wants the scene’s name, sound or footage deals with the co-op on its terms, and the money flows back to the members. With amapiano and gqom it went the other way.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band pb" id="s2s">
+ <div class="wrap">
+  <h2>South to South, and what a Grounder is</h2>
+  <p class="lead">South to South fits a different role from yours. Your role is something you do in your own name for Straatklank. South to South could join ResilientSA as a Grounder: an organisation that brings its own free programmes to communities that ask for them.</p>
+  <div class="grid2">
+   <div>
+    <div class="shot" data-img="s2s-logo" style="aspect-ratio:1;max-width:180px;margin-bottom:10px;background:#fff;border-radius:50%"><span class="ph"><b>South to South logo</b>coming from Deon</span></div>
+    <h3>What we know about South to South</h3>
+    <p>The South 2 South Cultural Corridor describes itself as an artist-led platform connecting Australasia, Southern Africa and the wider Global Majority, with artists, cultural practitioners, presenters, institutions, young people, funders and public partners forming an ecosystem around cultural movement. Its Facebook page lists a Cape Town postal code. Its first release was Victory’s Song in August 2026, with your Afrikaaps verse, Vicky Sampson, Kenzie from Welly and producer Winston Siljeur, moving between te reo Māori, Afrikaaps and English. Rachael Lowe leads the Aotearoa side. We’d love to hear the rest from you: who runs it here, how it’s set up, and what it wants to grow into.</p>
+   </div>
+   <div>
+    <h3>What South to South would gain</h3>
+    <ul>
+     <li>A way into communities that have asked for its kind of work, without having to find them or prove itself from scratch each time.</li>
+     <li>Totals and endorsements from those communities, to show its own funders the difference it makes.</li>
+     <li>A partner room in ResilientSA’s online portal, to apply, share programmes and see requests.</li>
+     <li>A natural link to the crews and artists Straatklank grows, ready for the corridor’s exchanges and residencies.</li>
+    </ul>
+   </div>
+  </div>
+  <h3>How a Grounder programme lands</h3>
+  <div class="flow">
+   <div><b>In the catalogue</b>The programme sits in a catalogue the node can see. Grounders don’t pitch.</div>
+   <div><b>The node checks</b>The Node Admin asks the cell stewards, and requests it only if at least one cell wants it.</div>
+   <div><b>Each cell chooses</b>A cell runs it or says no, and saying no costs nothing.</div>
+   <div><b>Shared things stay</b>Anything shared it builds, like a food garden, belongs to the whole node.</div>
+   <div><b>The node says</b>At the end, the node says whether it would recommend it to another community.</div>
+  </div>
+  <h3>Every Grounder signs up to the same four promises</h3>
+  <div class="promise">
+   <div class="card"><svg viewBox="0 0 56 56"><path class="k" d="M10 30h36v18H10zM14 30v-6h28v6M28 24v24M28 24c-6-10-16-8-12 0M28 24c6-10 16-8 12 0" style="stroke:var(--ochre)"/></svg><b>Free</b><p>Communities never pay for the programme.</p></div>
+   <div class="card"><svg viewBox="0 0 56 56"><path class="k" d="M12 30l10 10 22-24" style="stroke:var(--aloe)"/></svg><b>The community chooses</b><p>The node asks, and each cell can say no at no cost.</p></div>
+   <div class="card"><svg viewBox="0 0 56 56"><g class="k" style="stroke:var(--rain)"><circle cx="12" cy="28" r="6"/><circle cx="44" cy="28" r="6"/><path d="M18 28h20"/></g></svg><b>One channel</b><p>The Grounder works through the cell steward and never contacts members directly.</p></div>
+   <div class="card"><svg viewBox="0 0 56 56"><g class="k" style="stroke:var(--clay)"><path d="M10 46V30M22 46V18M34 46V24M46 46V12"/></g></svg><b>Totals, never names</b><p>The Grounder sees how many took part, never who.</p></div>
+  </div>
+  <p style="margin-top:16px">To be approved, a Grounder shows what pays for its programme, who backs it, what happens to the community if it can’t continue, its track record and two references. The ResilientSA board approves Grounders.</p>
+  <div class="grid2" style="margin-top:10px">
+   <div class="card" style="border-style:dashed">
+    <b>Still being worked out, not agreed</b>
+    <p><strong>Local people trained to land it.</strong> Each programme landed by one or more local people from the node, trained by the Grounder, so it runs in the community’s own voice and the skill stays when the Grounder leaves.</p>
+    <p style="margin-top:8px"><strong>A landing fee.</strong> Charged to the Grounder, paid from its own funding and never by the community, to cover preparing a node, supporting the stewards and reporting back. The amount is for the board to set. We’d value your view on both.</p>
+   </div>
+   <div class="card">
+    <b>Keeping the two roles apart</b>
+    <p>Because you’re linked to both, the link is declared openly, and someone on the board other than you and Deon checks South to South’s application. Straatklank nights wouldn’t be used to promote South to South’s programmes. That keeps both clean, so nobody can later say one paid for the other.</p>
+   </div>
+  </div>
+  <h3>How the two roles differ</h3>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th></th><th>You, in your own name</th><th>South to South, as a Grounder</th></tr></thead>
+   <tbody id="roles"></tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band aloe on-dark pb" id="open">
+ <div class="wrap">
+  <h2>Keeping the nights open to everyone</h2>
+  <p class="lead">We share your aim: nobody should miss a big night because they can’t pay. Your stamp card idea is the best answer we’ve seen, and this is how we’d build it so it still works after the pilot money runs out.</p>
+  <p>Straatklank is built on giving, and between neighbours no money changes hands. But big nights cost money, and artists deserve fair pay. If tickets are the only way in, the people the night is for get priced out. If pilot money makes every night free, the scene learns to run on grants and stops when they stop. So the question isn’t whether nights can be free. It’s who pays, so nobody is shut out and the scene can stand on its own.</p>
+  <h3>The idea: give your way in</h3>
+  <div class="door">
+   <svg viewBox="0 0 960 300" role="img" aria-label="On the left a neighbour earns stamps by working at jams; on the right people and shops pay into a night fund; both arrive at the same door with the same wristband">
+    <g style="color:#fff">
+     <rect x="20" y="40" width="270" height="200" rx="18" fill="rgba(255,255,255,.1)" stroke="#fff" stroke-width="3"/>
+     <text x="155" y="74" font-size="26" text-anchor="middle">A neighbour earns in</text>
+     <g class="k"><circle cx="80" cy="130" r="13"/><path d="M80 143v36m0 0l-14 30m14-30l14 30m-14-52l-24 6m24-6l26-18"/></g>
+     <rect x="118" y="118" width="60" height="34" rx="6" fill="#E6A854" stroke="#fff" stroke-width="3"/>
+     <text x="148" y="141" font-size="16" text-anchor="middle" fill="#1b1f1e">rig</text>
+     <g fill="#C85A3C" stroke="#fff" stroke-width="2"><circle cx="200" cy="130" r="12"/><circle cx="230" cy="130" r="12"/><circle cx="260" cy="130" r="12"/><circle cx="215" cy="160" r="12"/><circle cx="245" cy="160" r="12"/></g>
+     <text x="155" y="222" font-size="18" text-anchor="middle">set up, door, clean up, carry the rig</text>
+     <rect x="670" y="40" width="270" height="200" rx="18" fill="rgba(255,255,255,.1)" stroke="#fff" stroke-width="3"/>
+     <text x="805" y="74" font-size="26" text-anchor="middle">Others cover the seat</text>
+     <rect x="700" y="100" width="80" height="60" rx="6" fill="#3D6B8C" stroke="#fff" stroke-width="3"/><path d="M700 112h80" stroke="#fff" stroke-width="3"/><text x="740" y="142" font-size="15" text-anchor="middle">shop</text>
+     <g class="k"><circle cx="830" cy="112" r="12"/><path d="M830 124v32m0 0l-12 26m12-26l12 26m-12-46l-22 10m22-10l22 10"/></g>
+     <rect x="866" y="118" width="54" height="30" rx="5" fill="#E6A854" stroke="#fff" stroke-width="3"/><text x="893" y="139" font-size="14" text-anchor="middle" fill="#1b1f1e">ticket</text>
+     <text x="805" y="222" font-size="18" text-anchor="middle">one for the street, shop seats, stall fees</text>
+     <path d="M296 140 C360 140 380 150 420 150 M664 140 C600 140 580 150 540 150" class="k" stroke-dasharray="8 10"/>
+     <path d="M410 140l12 10-12 10M550 140l-12 10 12 10" class="k"/>
+     <rect x="430" y="60" width="100" height="180" rx="10" fill="#E6A854" stroke="#fff" stroke-width="3"/>
+     <circle cx="512" cy="156" r="6" fill="#1b1f1e"/>
+     <text x="480" y="44" font-size="24" text-anchor="middle">same door</text>
+     <rect x="440" y="262" width="80" height="18" rx="9" fill="#C85A3C" stroke="#fff" stroke-width="2"/>
+     <text x="480" y="298" font-size="17" text-anchor="middle">same wristband</text>
+    </g>
+   </svg>
+   <div class="door-m" aria-hidden="true">
+    <div><b>A neighbour earns in</b>Sets up, works the door, cleans up, carries the rig, and fills a stamp card.</div>
+    <div class="arrow">↓</div>
+    <div class="mid"><b>Same door, same wristband</b>Nobody can tell who paid in rands and who paid in stamps.</div>
+    <div class="arrow">↑</div>
+    <div><b>Others cover the seat</b>“One for the street” tickets, seats bought by local shops, and part of the stall fees.</div>
+   </div>
+  </div>
+  <figure class="pic" style="margin-top:18px;max-width:820px"><div class="shot" data-img="S1" style="aspect-ratio:3/2"><span class="ph"><b>Picture S1</b>A paid ticket and a full stamp card at the door</span></div><figcaption>A paid ticket and a full stamp card side by side at the door: both ways in look the same. A mock-up of Jits’s stamp card idea, not yet agreed by the board. AI-made impression.</figcaption></figure>
+  <div class="grid2" style="margin-top:14px">
+   <ul>
+    <li><b>A stamp seat</b> is a place at a big night kept for someone who pays with a full stamp card instead of rands. Same ticket, same wristband, so nobody can tell how they got in.</li>
+    <li><b>Stamps are earned</b> from work the night needs: setting up, marshalling, the door, cleaning up, carrying the rig, painting the booth, helping at free jams. One named card per person, stamped only by the crew. No stamps for bringing friends, so nobody turns into a recruiter.</li>
+    <li><b>Every stamp seat is covered before the night</b> by a night fund: “one for the street” tickets, local shops buying seats for the street (thanked together, never ranked), part of vendors’ stall fees and the rig’s handling fee. The number of stamp seats follows what’s covered.</li>
+   </ul>
+   <ul>
+    <li><b>Artists are paid from the whole night fund</b> on a written split agreed before the night, so a stamp seat is never their loss.</li>
+    <li><b>Pilot money is a bridge.</b> It helps with the first nights and shrinks to nothing on a date everyone knows from the start.</li>
+    <li><b>Children stay safe.</b> Under-18s earn stamps only at daytime jams, with a guardian’s consent and a safety plan, and never on night-time work.</li>
+    <li><b>How we’d know it works:</b> start with a paper card at the first free jams, no app. It works when a big night with stamp seats pays for itself without pilot money.</li>
    </ul>
   </div>
-  <div>
-   <h2>The booth</h2>
-   <svg viewBox="0 0 400 200" aria-hidden="true"><path d="M120 70h160l-20 110H140Z" fill="#E6A854" class="kf"/><path d="M134 100l16-14 16 14 16-14 16 14 16-14 16 14 16-14 16 14 16-14 12 10" class="k" style="stroke:#C85A3C;stroke-width:5"/><circle cx="200" cy="140" r="20" fill="#4A7256" class="kf"/><path d="M110 70h180" class="k"/><path d="M60 180V120M60 120l-12 14M60 120l12 14" class="k" style="stroke:#3D6B8C"/><path d="M340 180V120M340 120l-12 14M340 120l12 14" class="k" style="stroke:#3D6B8C"/><path d="M20 184h360" class="k"/></svg>
-   <p>In Belém the booth is the star of the night. Ours would be designed with your crew and painted by local artists, so it becomes Straatklank's own look.</p>
-   <p>The body could be cut from plywood in the Delft workshop and built early. A lift that raises it could come later, once the crew can look after it.</p>
+  <div class="grid2" style="margin-top:22px;align-items:start">
+   <div>
+    <h3 style="margin-top:0">A first mock-up of the card</h3>
+    <div class="stampcard" aria-label="Mock-up of a paper stamp card with ten stamp circles, four stamped">
+     <h4>Straatklank stamp card</h4>
+     <p class="meta">Name: ______________ · Delft · No. 0001</p>
+     <div class="stamps" id="stamps"></div>
+     <p class="fine">Stamped by the crew only. One card per person. Ten stamps get you in to a big night, same ticket as everyone. Idea by Jits.</p>
+    </div>
+    <p class="note">Its look, its name and what earns a stamp are yours and the crews’ to shape.</p>
+   </div>
+   <div>
+    <h3 style="margin-top:0">What a night agreement could say</h3>
+    <p style="font-size:16px">Signed before each big night by the host, the crew, the artists and ResilientSA. A starting point to fix together, not a legal document.</p>
+    <button class="copy" id="copyAg" type="button">Copy the agreement</button>
+<pre id="agreement">NIGHT AGREEMENT (example)
+
+Night: ________  Place: ________  Date: ________
+Host: ________  Local crew: ________  Artists and DJs: ________
+
+1. One ticket for everyone. People pay in rands or with a full
+   stamp card.
+2. Stamp seats. We set aside ___ stamp seats. Each one is covered
+   by the night fund before the night.
+3. The night fund. Ticket money, "one for the street" tickets, seats
+   bought by local shops, ___ of stall fees and the rig handling fee
+   go into the local crew's account. Two people sign for any payment.
+4. The split. After agreed costs, the fund is shared like this:
+   artists and DJs ___, local crew ___, rig upkeep ___, next night ___.
+5. Credit. Every artist and producer is named on the night and
+   wherever a recording is shared.
+6. Children. Under-18s perform and are filmed only with a
+   guardian's consent. The safety plan is attached.
+7. Footage. Nothing filmed on the night is sold or licensed
+   without the agreement of the people in it.
+
+Signed: Host ____  Crew lead ____  Artists' rep ____  ResilientSA ____</pre>
+   </div>
   </div>
  </div>
 </section>
 
-<section class="band kids">
+<section class="band ochre on-dark pb" id="culture">
  <div class="wrap">
-  <svg viewBox="0 0 240 200" aria-hidden="true"><path d="M120 20l80 30v50c0 50-40 80-80 90-40-10-80-40-80-90V50Z" fill="#E6A854" class="kf"/><circle cx="100" cy="88" r="12" class="k" style="stroke:#1b1f1e"/><path d="M100 100v30m0 0l-10 24m10-24l10 24m-10-18l20-8" class="k" style="stroke:#1b1f1e"/><circle cx="140" cy="104" r="9" class="k" style="stroke:#1b1f1e"/><path d="M140 113v20m0 0l-8 18m8-18l8 18m-8-14l-20-4" class="k" style="stroke:#1b1f1e"/></svg>
-  <div>
-   <h2>Children come first</h2>
-   <p>Many of the best young dancers are under 18. Every free gig with children gets a simple safety plan: a safe venue, adults on duty, first aid and a plan for getting home.</p>
-   <p>Dancers under 18 need a parent's or guardian's consent to perform, and to be filmed.</p>
+  <h2>Protecting the culture from being taken</h2>
+  <p class="lead">You and Deon share a worry: that once Straatklank works, outsiders take the sound, the look and the money, and the people who made it are left with nothing again. It has happened here before, so we’d build the protection in from the first night.</p>
+  <div class="past" id="past"></div>
+  <div class="grid2" style="margin-top:26px">
+   <div>
+    <h3>Heritage belongs to the people who carry it</h3>
+    <p>Many families on the Cape Flats and the West Coast carry Khoi and San heritage, alongside heritage from people who were enslaved and brought here, and others. That heritage isn’t ours to use as a brand. Straatklank won’t use San or Khoi names, symbols or stories as decoration. They come in only when Khoi and San people choose to bring them in, in their own words.</p>
+    <p class="quote">“It’s for us to decide to open the door.”</p>
+    <p style="font-size:15px">From the San code of research ethics, 2017, which says outsiders “must not come in through the window”. We’d hold Straatklank to the same rule.</p>
+   </div>
+   <div>
+    <h3>What the law and others already offer</h3>
+    <p>The Indigenous Knowledge Act of 2019 treats music, sound, spoken expression and expressions by action, such as dance, as indigenous cultural expressions. Using them commercially calls for a licence, the community’s informed consent and a benefit-sharing agreement. The office that runs it is still being set up, so we wouldn’t lean on it alone, but it backs what we propose.</p>
+    <p>The rooibos agreement shows an industry can pay the people whose knowledge it uses. Since 2019 rooibos processors pay a levy on what they buy from farmers, and the first payment of about R12.2 million went in equal parts to a San trust and a Khoi trust.</p>
+   </div>
   </div>
+  <h3>The safeguards we’d propose</h3>
+  <div class="safe" id="safe"></div>
+  <p style="margin-top:16px">We’d like to write these with you and with local artists before the first jam, so they come from the street and not from us.</p>
  </div>
 </section>
 
-<section class="band green">
+<section class="band soft" id="ask">
  <div class="wrap">
-  <h2>Your legacy</h2>
-  <p>Not a job description. This is what we'd hope you and your crew bring, and what stays behind when you move on.</p>
-  <div class="earn">
-   <div class="card"><b>Shape the sound</b>Lead the sound and the feel of the jams and the big nights, with local artists and producers.</div>
-   <div class="card"><b>Keep the rig safe</b>Run and look after the rig at every event, so it's always ready and nobody gets hurt.</div>
-   <div class="card"><b>Grow the local crew</b>Coach the new local staging and events crew in each place, side by side, until it can run a night without you.</div>
-   <div class="card"><b>Leave it standing</b>When a local crew runs its own night, that's your legacy: a scene that carries on in its own street.</div>
-  </div>
-  <p style="margin-top:14px">The details of your role get agreed with the ResilientSA board.</p>
+  <h2>Where we’d love your view</h2>
+  <div class="qs" id="qs"></div>
  </div>
 </section>
 
-<section class="band open pb">
+<section class="band rain on-dark" id="next">
  <div class="wrap">
-  <h2>What's still open</h2>
-  <ul>
-   <li>The ResilientSA board meets in early January and still has to agree all of this.</li>
-   <li>Your role, fee, scope and dates wait for the board. Because we'd work closely together, your role is recorded openly so the board decides it fairly. That protects you and me.</li>
-   <li>"Straatklank" is a working name. It's yours to test.</li>
-   <li>Every night says the same plain thing: this is a pilot, not a promise.</li>
-  </ul>
-  <h2 style="margin-top:.8em">Where we'd love your help</h2>
-  <div class="qs">
-   <div>What's the sound and the dance right now in Delft and on the West Coast?</div>
-   <div>Which artists, producers and dancers would you trust with this?</div>
-   <div>How do tracks get onto taxi playlists today, and who decides what plays?</div>
-   <div>How do people pay at events today: card, cash or something else?</div>
-   <div>How should ticket money be split so it feels fair to everyone?</div>
-   <div>What's a fair deal for a dance crew, and the minimum for a paid night?</div>
-   <div>Who should design and paint the booth with you, and what should it say about the place?</div>
-   <div>Does "Straatklank" land? What would you call it in Kaaps?</div>
+  <h2>What happens next</h2>
+  <div class="next">
+   <div class="card"><b>This conversation</b><p>We talk it through again after you’ve given it more thought, and you tell us what works and what doesn’t.</p></div>
+   <div class="card"><b>You and your crew</b><p>Share this with your crew and bring back their questions.</p></div>
+   <div class="card"><b>The board, 6 January</b><p>The ResilientSA board meets online, and we’d love to introduce you.</p></div>
+   <div class="card"><b>A first park jam</b><p>Once the board agrees and we’ve secured funding, we set the first free jam together, with the paper stamp card and the safeguards in place.</p></div>
   </div>
+  <div class="notes" aria-label="Lines for notes"></div>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <h2>What happens next</h2>
-  <div class="steps">
-   <div class="step"><b><span class="num">1</span>This chat</b><span>We talk it through, and you tell us what works and what doesn't.</span></div>
-   <div class="step"><b><span class="num">2</span>You and your crew</b><span>Share this with your crew or band, and bring their questions back.</span></div>
-   <div class="step"><b><span class="num">3</span>The board, 6 January</b><span>The ResilientSA board meets, and we'd love to introduce you.</span></div>
-   <div class="step"><b><span class="num">4</span>A first park jam</b><span>Once the board agrees, we set the first free jam together.</span></div>
-  </div>
+  <h2>Sources</h2>
+  <ul class="src" id="src"></ul>
  </div>
 </section>
+<p class="foot">Straatklank is a working name · Conversation draft for Jits from Deon, ResilientSA NPC · December 2026 · Pictures are AI-made impressions</p>
 
-<section class="band ask">
- <div class="wrap">
-  <p class="big">Will you help shape Straatklank, and meet the ResilientSA board in January?</p>
-  <div class="notes" aria-label="Space for notes"></div>
- </div>
-</section>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const scenes=[
+ ['Champeta','Cartagena, Colombia','The sound system (picó) earns from hire all year, not only at its own parties.','The rig can be a small business, not just a stage.'],
+ ['Sound systems','Kingston, Jamaica','Door money and food and drink sellers carry the night.','Noise rules and permit costs can end a scene quietly, so plan the legal side first.'],
+ ['Notting Hill Carnival','London','The community holds the organising body.','Whoever holds the organisation holds the event.'],
+ ['Amapiano','Gauteng','Free sharing and cheap software spread it fast.','Much of the money went to big names and outside labels, and young producers went uncredited.'],
+ ['Gqom','Durban','Taxis played it everywhere, for free.','An outside label shaped how the world saw it.'],
+ ['Singeli','Dar es Salaam','One studio became the scene’s home base.','A standing local studio corner may matter more than any one night.'],
+ ['Gengetone','Nairobi','Youth groups and matatu culture lit it up fast.','It faded within a few years, through splits and unclear ownership.'],
+ ['Comuna 13','Medellín','Hip hop schools and murals helped turn the area around.','Outside tour operators now take most of the tourist money, and gangs tax the tours.']
+];
+document.getElementById('scenes').innerHTML=scenes.map(s=>`<div class="scene"><b>${s[0]}</b><small>${s[1]}</small><p>${s[2]}</p><p class="l">${s[3]}</p></div>`).join('');
 
-<p class="foot">ResilientSA · Straatklank · December 2026 · Pilot, not a promise.</p>
+const tiers=[
+ ['1a','1b','Lean rig','Free after-school battles and small jams in halls, schools and church yards.','One or two small speakers, a controller and a mic. A few people carry it.'],
+ ['2a','2b','Park jam rig','Saturday and after-school park jams on municipal fields.','A pair of tops and a sub, battery power, a gazebo and a small painted booth.'],
+ ['3a','3b','Full night rig','The big Delft and Piketberg nights.','Two tops and two subs or more, the full painted booth, lights, its own power and a trailer.'],
+ ['N3','4b','The ideal rig','Where the scene could grow.','A booth on a hydraulic lift, LED screens in its front, an LED wall behind the artists’ stage, smoke and speaker towers.']
+];
+document.getElementById('tiers').innerHTML=tiers.map(t=>`<div class="tier"><figure class="pic"><div class="shot" data-img="${t[0]}"><span class="ph"><b>Picture ${t[0]}</b>${esc(t[2])} in use</span></div></figure><h3>${esc(t[2])}</h3><p class="who">${esc(t[3])}</p><p class="note" style="margin:0 0 4px">${esc(t[4])}</p><div class="shot thumb" data-img="${t[1]}"><span class="ph"><b>${t[1]}</b>the kit on its own</span></div></div>`).join('');
 
+const roles=[
+ ['What it is','Straatklank’s creative lead for the first round','An organisation offering its own free programmes'],
+ ['Who pays','ResilientSA, through its funding proposal','South to South’s own funders'],
+ ['How it starts','The ResilientSA board agrees your role','The board approves South to South as a Grounder, then each node asks'],
+ ['How long','First round (or more), then you step back','For as long as communities keep asking'],
+ ['Who it answers to','The pilot plan and the board','The Grounder promises, and each community’s yes or no']
+];
+document.getElementById('roles').innerHTML=roles.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+document.getElementById('stamps').innerHTML=Array.from({length:10},(_,i)=>i<4?`<span class="on">set up</span>`:i===9?`<span class="go">entry</span>`:`<span>${i+1}</span>`).join('');
+
+const past=[
+ ['Kaaps itself','It took shape from the 1500s in meetings between Khoi and San people, people from South-East Asia, and Dutch, Portuguese and English speakers, and was first written in Arabic script. Afrikaner nationalists later took much of it to build standard Afrikaans, while Kaaps speakers were told their speech wasn’t respectable. The first Kaaps dictionary, from UWC with Heal the Hood, is part of taking it back.'],
+ ['Solomon Linda','He wrote Mbube in 1939, the song the world knows as The Lion Sleeps Tonight. He wasn’t credited, didn’t share in what it earned, and died so poor that his family took 18 years to buy his tombstone.'],
+ ['Amapiano and gqom','Both grew in townships on free sharing. Much of the money went to big names, promoters and outside labels, and many young producers were never credited.'],
+ ['Comuna 13, Medellín','Hip hop helped turn a neighbourhood around. Now one outside operator handles most of the tourists who come to see it.']
+];
+document.getElementById('past').innerHTML=past.map(p=>`<div class="card"><b>${p[0]}</b><p>${p[1]}</p></div>`).join('');
+
+const icon={
+ music:'<path class="k" d="M20 40V14l24-6v26"/><circle class="k" cx="15" cy="40" r="6"/><circle class="k" cx="39" cy="34" r="6"/>',
+ name:'<path class="k" d="M8 20h40v18H8z"/><path class="k" d="M14 38v10M42 38v10M16 29h24"/>',
+ circle:'<g class="k"><circle cx="28" cy="14" r="6"/><circle cx="12" cy="36" r="6"/><circle cx="44" cy="36" r="6"/><path d="M20 20l-4 9M36 20l4 9M18 38h20"/></g>',
+ pay:'<g class="k"><path d="M8 34h40v14H8z"/><path d="M28 8v20M20 20l8 8 8-8"/></g>',
+ local:'<g class="k"><path d="M28 48s-16-14-16-26a16 16 0 0 1 32 0c0 12-16 26-16 26z"/><circle cx="28" cy="22" r="5"/></g>',
+ cam:'<g class="k"><path d="M8 18h30v22H8zM38 24l10-6v22l-10-6"/></g>',
+ same:'<g class="k"><path d="M28 8l16 6v12c0 12-8 18-16 22-8-4-16-10-16-22V14z"/><path d="M21 28l5 5 10-11"/></g>'
+};
+const safe=[
+ ['music','Your work stays yours','Artists own their tracks. A one-page split sheet is signed before each recording, works are registered with SAMRO or CAPASSO in the artists’ names, and every producer is credited.'],
+ ['name','The name stays local','Straatklank, or the name the crews choose, is registered early and held by the crews’ co-op or a trust they control. Who holds it is for the board and the crews to decide together.'],
+ ['circle','A culture circle with a real say','Local artists, elders and Khoi and San voices from each place. Any outside use of the scene’s sound, name, look, dances or footage needs their yes.'],
+ ['pay','Outsiders pay in','A brand, label, film crew or tour operator that uses the scene pays a fair share, in writing, into the local crew’s co-op or the night fund, like the rooibos levy.'],
+ ['local','Local first','Local crews, producers and vendors get first right to work and sell at the nights. No outside promoter can book a night under the scene’s name.'],
+ ['cam','Faces and footage','People are filmed only with their consent, children only with a guardian’s consent, and nobody’s image is licensed to a brand without their yes.'],
+ ['same','We keep the same rules','ResilientSA doesn’t sell the music, take a cut of artists’ income or own the culture. When we step back, everything stays with the street.']
+];
+document.getElementById('safe').innerHTML=safe.map(s=>`<div class="card"><svg viewBox="0 0 56 56" aria-hidden="true">${icon[s[0]]}</svg><b>${s[1]}</b><p>${s[2]}</p></div>`).join('');
+
+const qs=[
+ 'Across the Cape Flats right now, the sound and the dance young people follow include Skeur Hom dance battles, Afrikaans gqom (Temple Boys), Afrikaans drill out of Manenberg (Ziggy 4x), Yaadt house parties, amapiano and 3-step, and koortjies in church, with rieldans still strong in West Coast farm schools. Does that match what you see in Delft and Piketberg?',
+ 'What should earn a stamp, and how many should a big night take?',
+ 'Were you thinking pilot money would pay the artists so nights can be free? How would they get paid once it ends?',
+ 'Would artists take pay from a shared night fund on a written split, rather than per ticket?',
+ 'Which kind of shops and businesses would buy seats for the street?',
+ 'Who should sit on the culture circle in each place, and who should speak for Khoi and San heritage, where it applies?',
+ 'Who runs South to South here, and what programmes could it bring as a Grounder?',
+ 'Does “Straatklank” stay? If not, what would you call this street culture scene in Kaaps?'
+];
+document.getElementById('qs').innerHTML=qs.map(q=>`<div>${q}</div>`).join('');
+
+const src=[
+ ['South 2 South Cultural Corridor: Victory’s Song, Bandcamp, 22 Aug 2026','https://south2southculturalcorridor.bandcamp.com/track/victorys-song'],
+ ['Victory’s Song and the South 2 South Cultural Corridor, IOL, 24 Aug 2026','https://iol.co.za/entertainment/music/2026-08-24-boksvsnz-rivalry-becomes-a-cross-cultural-music-collaboration-with-victorys-song/'],
+ ['Jitsvinger’s New Zealand residency, Music in Africa, 12 Feb 2026','https://musicinafrica.net/magazine/news-jitsvinger-set-tour-new-zealand/'],
+ ['Jitsvinger to tour the Netherlands, allAfrica, 2017','https://allafrica.com/stories/201702100294.html'],
+ ['Afrikaaps (2010), Africa is a Country','https://www.africasacountry.com/2010/08/the-liberation-of-afrikaans'],
+ ['Tecnobrega figures, FGV, Overmundo and FIPE (2006), via Gabbay in e-Compós','https://e-compos.org.br/e-compos/article/download/183/184/547'],
+ ['Tecnobrega and major label output, openDemocracy','https://www.opendemocracy.net/en/brazil-music-3880jsp/'],
+ ['Aparelhagens declared heritage of Pará, Diário do Pará, 2022','https://diariodopara.com.br/para/aparelhagens-agora-sao-patrimonio-cultural-imaterial-do-para'],
+ ['The economics of champeta, PRI The World','https://theworld.org/stories/2014/04/23/economics-champeta-michael-birnbaum-quintero'],
+ ['Kingston’s sound and noise law, Next City','https://nextcity.org/features/view/can-a-city-famous-for-its-sound-quiet-down'],
+ ['Amapiano producers and exploitation, Mixmag','https://mixmag.net/feature/amapiano-second-wave-south-africa-upcoming-producers-exploitation-black-diamonds'],
+ ['Taxis and gqom, Electronic Beats','https://electronicbeats.net/the-feed/taxis-keeping-durbans-raw-house-sound-thumping'],
+ ['Singeli and Sisso’s studio, PAM','https://pam-magazine.com/singeli-the-future-sound-of-tanzania'],
+ ['Gengetone’s decline, The Standard','https://www.standardmedia.co.ke/entertainment/news/article/2001407549/gengetone-on-its-knees'],
+ ['Comuna 13 and tourism, InSight Crime','https://insightcrime.org/news/medellin-most-crime-ridden-area-top-tourist-destination/'],
+ ['The first Kaaps dictionary, and why it matters, Mail & Guardian, 30 Aug 2021','https://mg.co.za/2021-08-30-the-first-ever-dictionary-of-south-africa-s-kaaps-language-has-launched-why-it-matters/'],
+ ['Solomon Linda and indigenous knowledge, Minister Nzimande, 26 Sep 2022','https://www.gov.za/ve/news/speeches/minister-blade-nzimande-protection-indigenous-knowledge-and-recognition-solomon-linda'],
+ ['Indigenous Knowledge Act 6 of 2019, gov.za','https://www.gov.za/sites/default/files/gcis_document/201908/4264719-8act6of2019protectpromodevelopmanagementindigenousknowledgeact.pdf'],
+ ['Rooibos benefit sharing with San and Khoi communities, gov.za, 14 Jul 2022','https://www.gov.za/node/814807'],
+ ['San Council launches code of ethics for researchers, Mail & Guardian, 6 Mar 2017','https://mg.co.za/article/2017-03-06-san-council-launches-code-of-ethics-for-researchers'],
+ ['Skeur Hom dance battle opens pathways for young Cape Flats talent, Western Cape Government','https://www.westerncape.gov.za/article/skeur-hom-dance-battle-opens-pathways-young-cape-flats-talent'],
+ ['Think you know everything about gqom? Afrikaans gqom, The Citizen','https://citizen.co.za/entertainment/think-you-know-everything-about-gqom-afrikaans-gqom'],
+ ['Ziggy 4x and the rise of drill in the Western Cape, Drum, 8 Oct 2024','https://www.news24.com/drum/celebs/news/ziggy-4x-and-the-rise-of-drill-in-the-western-cape-20241008'],
+ ['The Yaadt party is making room on the dancefloor, Texx and the City, Jul 2026','https://texxandthecity.com/2026/07/the-yaadtpaati-is-making-room-for-itself-and-everyone-else-on-the-dancefloor/'],
+ ['Rieldans inspires learners in a rural community, Daily Maverick, 21 Dec 2023','https://www.dailymaverick.co.za/article/2023-12-21-centuries-old-indigenous-celebratory-dance-style-inspires-learners-in-a-rural-community/']
+];
+document.getElementById('src').innerHTML=src.map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('');
+
+// picture slots: show a picture from img/<id>.jpg when it has been added, otherwise keep the frame
+for(const slot of document.querySelectorAll('[data-img]')){
+ const img=new Image();
+ img.alt='AI-made impression, picture '+slot.dataset.img;
+ img.onload=()=>{slot.classList.add('has-img');slot.appendChild(img)};
+ img.src='img/'+slot.dataset.img+'.jpg';
+}
+
+const btn=document.getElementById('copyAg');
+btn.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(document.getElementById('agreement').textContent);btn.textContent='Copied'}
+ catch(e){btn.textContent='Select the text to copy'}
+ setTimeout(()=>btn.textContent='Copy the agreement',2200);
+});
+}
+</script>
 </body>
 </html>
