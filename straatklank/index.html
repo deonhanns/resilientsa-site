@@ -610,7 +610,7 @@ const tiers=[
  ['1a','1b','Lean rig','Free after-school battles and small jams in halls, schools and church yards.','One or two small speakers, a controller and a mic. A few people carry it.'],
  ['2a','2b','Park jam rig','Saturday and after-school park jams on municipal fields.','A pair of tops and a sub, battery power, a gazebo and a small painted booth.'],
  ['3a','3b','Full night rig','The big Delft and Piketberg nights.','Two tops and two subs or more, the full painted booth, lights, its own power and a trailer.'],
- ['N3','4b','The ideal rig','Where the scene could grow.','A booth on a hydraulic lift, LED screens in its front, an LED wall behind the artists’ stage, smoke and speaker towers.']
+ ['N3','4b','The ideal rig','Where the scene could grow.','A booth on a hydraulic lift wrapped in LED walls, a big LED wall behind the artists’ stage, smoke and speaker towers.']
 ];
 document.getElementById('tiers').innerHTML=tiers.map(t=>`<div class="tier"><figure class="pic"><div class="shot" data-img="${t[0]}"><span class="ph"><b>Picture ${t[0]}</b>${esc(t[2])} in use</span></div></figure><h3>${esc(t[2])}</h3><p class="who">${esc(t[3])}</p><p class="note" style="margin:0 0 4px">${esc(t[4])}</p><div class="shot thumb" data-img="${t[1]}"><span class="ph"><b>${t[1]}</b>the kit on its own</span></div></div>`).join('');
 
@@ -697,7 +697,7 @@ document.getElementById('src').innerHTML=src.map(s=>`<li><a href="${esc(s[1])}">
 // picture slots: show a picture from img/<id>.jpg when it has been added, otherwise keep the frame
 for(const slot of document.querySelectorAll('[data-img]')){
  const img=new Image();
- img.alt='AI-made impression, picture '+slot.dataset.img;
+ img.alt=slot.dataset.img==='s2s-logo'?'South 2 South Cultural Corridor logo':'AI-made impression, picture '+slot.dataset.img;
  img.onload=()=>{slot.classList.add('has-img');slot.appendChild(img)};
  img.src='img/'+slot.dataset.img+'.jpg';
 }
